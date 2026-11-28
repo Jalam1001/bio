@@ -4,7 +4,8 @@
 Youngstown State University · Youngstown, Ohio, USA
 
 **Live site:** [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/)  
-**CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)
+**CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)  
+**Detailed research bio:** [HTML](https://jalam1001.github.io/bio/research-bio.html) · [PDF](https://jalam1001.github.io/bio/research-bio.pdf)
 
 This repository is the source for a personal academic and professional biography, published with GitHub Pages from the `main` branch.
 
@@ -143,10 +144,12 @@ I have been actively engaged in advancing engineering education through the inte
 | File | Purpose |
 |------|---------|
 | `index.html` | Bio page served by GitHub Pages |
+| `research-bio.html` | Detailed academic biography and reconstructed research bibliography |
+| `research-bio.pdf` | Typeset PDF of the detailed research bio, generated from the HTML |
 | `ja.svg` | JA monogram |
 | `og-image.png` | Open Graph / Twitter card image (1200×630) |
 | `cv.pdf` | Downloadable CV, generated from the page |
-| `scripts/generate_assets.py` | Regenerates `cv.pdf` and `og-image.png` |
+| `scripts/generate_assets.py` | Regenerates `cv.pdf`, `research-bio.pdf`, and `og-image.png` |
 
 To preview locally, open `index.html` in a browser or serve the folder:
 
@@ -154,7 +157,7 @@ To preview locally, open `index.html` in a browser or serve the folder:
 python3 -m http.server 8000 --directory .
 ```
 
-To regenerate the CV and social-card image (requires Python and Playwright with Chromium):
+To regenerate the CV, the detailed research-bio PDF, and the social-card image (requires Python and Playwright with Chromium):
 
 ```bash
 python3 scripts/generate_assets.py

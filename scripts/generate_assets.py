@@ -12,6 +12,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 CV_PATH = ROOT / "cv.pdf"
+RESEARCH_PDF = ROOT / "research-bio.pdf"
 OG_PATH = ROOT / "og-image.png"
 
 
@@ -130,6 +131,27 @@ def main() -> None:
             )
             page.close()
 
+            # Detailed research bio PDF
+            research = browser.new_page(viewport={"width": 1280, "height": 900})
+            research.emulate_media(media="print")
+            research.goto(f"{base}/research-bio.html", wait_until="networkidle", timeout=30000)
+            research.pdf(
+                path=str(RESEARCH_PDF),
+                format="Letter",
+                print_background=True,
+                prefer_css_page_size=True,
+                display_header_footer=True,
+                header_template="<div></div>",
+                footer_template=(
+                    "<div style=\"font-size:9px;width:100%;padding:0 0.7in;color:#555;"
+                    "display:flex;justify-content:space-between;font-family:system-ui,sans-serif\">"
+                    "<span>JAVED ALAM | ACADEMIC BIOGRAPHY</span>"
+                    "<span class=\"pageNumber\"></span></div>"
+                ),
+                margin={"top": "0.65in", "bottom": "0.75in", "left": "0.7in", "right": "0.7in"},
+            )
+            research.close()
+
             # Open Graph image
             og = browser.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
             og_file = ROOT / "_og_card.html"
@@ -145,6 +167,7 @@ def main() -> None:
         httpd.shutdown()
 
     print(f"Wrote {CV_PATH} ({CV_PATH.stat().st_size} bytes)")
+    print(f"Wrote {RESEARCH_PDF} ({RESEARCH_PDF.stat().st_size} bytes)")
     print(f"Wrote {OG_PATH} ({OG_PATH.stat().st_size} bytes)")
 
 

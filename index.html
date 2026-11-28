@@ -250,6 +250,28 @@
       white-space: nowrap;
     }
 
+    .doc-links {
+      margin: 0 0 1.4rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .doc-links a {
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .doc-links a:hover,
+    .doc-links a:focus {
+      text-decoration: underline;
+    }
+
+    .doc-links.bottom {
+      margin: 2.2rem 0 0;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--border);
+    }
+
     @media (max-width: 560px) {
       body {
         margin: 24px auto;
@@ -408,6 +430,8 @@
   </div>
   <a class="cv-button" href="cv.pdf">Download CV (PDF)</a>
 </header>
+
+<p class="doc-links">Detailed research bio: <a href="research-bio.html">HTML</a> · <a href="research-bio.pdf">PDF</a></p>
 
 <h2>Summary</h2>
 <p>
@@ -573,6 +597,8 @@ I have been actively engaged in advancing engineering education through the inte
     <span class="meta"> — AI models, datasets and Spaces</span>
   </li>
 </ul>
+
+<p class="doc-links bottom">Detailed research bio: <a href="research-bio.html">HTML</a> · <a href="research-bio.pdf">PDF</a></p>
 
 </body>
 </html>
