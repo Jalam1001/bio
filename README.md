@@ -3,7 +3,12 @@
 **Professor Emeritus, Civil & Environmental Engineering**  
 Youngstown State University · Youngstown, Ohio, USA
 
-**Live site:** [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/)
+**Live site:** [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/)  
+**CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)
+
+This repository is the source for a personal academic and professional biography, published with GitHub Pages from the `main` branch.
+
+The website source (HTML, CSS, SVG, and asset-generation scripts) is licensed under the [MIT License](LICENSE). The biographical text and CV content are © Javed Alam.
 
 ---
 
@@ -11,7 +16,19 @@ Youngstown State University · Youngstown, Ohio, USA
 
 I am a Professor Emeritus of Civil and Environmental Engineering at Youngstown State University with over four decades of experience in engineering education, research, and academic leadership. My career spans structural mechanics, computational methods, and early applications of artificial neural networks in civil engineering.
 
-I have been actively engaged in advancing engineering education through the integration of computational tools, web technologies, and innovative instructional methods, beginning in the early era of the World Wide Web.
+I have been actively engaged in advancing engineering education through the integration of computational tools, web technologies, and innovative instructional methods, beginning in the early era of the World Wide Web. I now build interactive science, visual and health web and Android apps with AI agents.
+
+---
+
+## Recent work
+
+- [Visual Perception Lab](https://jalam1001.github.io/visual-perception-lab/) — An interactive website, PWA and Android app about how humans see: illusions, Magic Eye, reversible motion, attention, color and light, and the visual brain.
+- [Fractal Explorer](https://jalam1001.github.io/fractal-explorer/) — A browser-based explorer of the Mandelbrot set, Julia sets, and other classic fractals.
+- [Psychedelic Visions](https://jalam1001.github.io/psychedelic-visions/) — Living geometry and generative music: kaleidoscopes, fractals, Islamic geometry, living carpets, and mandalas.
+- [BreathWork](https://jalam1001.github.io/breathwork/) — Guided breathing-meditation website (HTML, JavaScript, PWA) and Android app (Kotlin, Jetpack Compose). [Also in Hindi](https://jalam1001.github.io/breathwork-hindi/).
+- [Memory in Old Age](https://jalam1001.github.io/memory-in-old-age/) — An interactive site on memory in older age, covering causes of decline, ways to improve, self-tests, and memory games.
+- [I Ching — The Living Oracle](https://jalam1001.github.io/iching-living-oracle/) — An offline-first I Ching web app, PWA and Android app, with plain-English readings of the 64 hexagrams and 384 lines.
+- [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) — A monograph on how engineering capacity has shaped human hierarchy and national power, from early tools to modern AI.
 
 ---
 
@@ -55,17 +72,14 @@ I have been actively engaged in advancing engineering education through the inte
 
 ## Awards
 
-- **Distinguished Professor Award**, Youngstown State University — 1986–1987  
-- **Distinguished Professor Award**, Youngstown State University — 1994–1995  
-- **Distinguished Professor Award**, Youngstown State University — 1999–2000  
-- **Distinguished Professor Award**, Youngstown State University — 2005–2006  
+- **Distinguished Professor Award**, Youngstown State University — 1986–87, 1994–95, 1999–2000, 2005–06
 
 ---
 
 ## NSF Grants
 
 - **CCLI-EMD: Development of a Finite Element Method Learning Environment for Undergraduates** — **$74,999**  
-  *I contributed as a Co-Principal Investigator; due to technical reasons, I withheld my name from the formal proposal submission and acted as a consultant.*
+  *Contributed as co-developer and consultant.*
 
 - **Developing an Instructional Opticaldisc Production Laboratory for Industrial and Civil Engineering** — **$11,255**
 
@@ -78,17 +92,55 @@ I have been actively engaged in advancing engineering education through the inte
    *Proceedings of the ASME Graduate Student Technical Conference*,  
    University of Arkansas, Fayetteville, AR, April 6–8, 2006.
 
-2. **Multimedia-Aided Prototype e-Learning (MAPeL) Modules for Teaching the Fundamentals of the Finite Element Method**  
+2. **[Multimedia-Aided Prototype e-Learning (MAPeL) Modules for Teaching the Fundamentals of the Finite Element Method](https://doi.org/10.18260/1-2--2432)**  
    V. S. Aluri, J. Alam, J. J. Rencis  
    *Proceedings of the American Society for Engineering Education (ASEE) Annual Conference and Exposition*,  
-   Honolulu, HI, 2007.
+   Honolulu, HI, 2007.  
+   doi:[10.18260/1-2--2432](https://doi.org/10.18260/1-2--2432)
 
-3. **Online Multimedia-Based e-Lecture Interface Using Human-Like Animated Pedagogical Agent for Effective Dissemination of the Finite Element Method**  
+3. **[Online Multimedia-Based e-Lecture Interface Using Human-Like Animated Pedagogical Agent for Effective Dissemination of the Finite Element Method](https://doi.org/10.18260/1-2--147)**  
    V. S. Aluri, J. J. Rencis, J. Alam  
    *Proceedings of the American Society for Engineering Education (ASEE) Annual Conference and Exposition*,  
-   Chicago, IL, 2006.
+   Chicago, IL, 2006.  
+   doi:[10.18260/1-2--147](https://doi.org/10.18260/1-2--147)
 
-4. **eLearning, Interactive Hypermedia, Neuroscience and Digital Learning Module Creation**  
+4. **[eLearning, Interactive Hypermedia, Neuroscience and Digital Learning Module Creation](https://doi.org/10.1109/ICALT.2006.1652477)**  
    Javed Alam  
    *Proceedings of the 6th IEEE International Conference on Advanced Learning Technologies (ICALT 2006)*,  
-   Kerkrade, The Netherlands, 5–7 July 2006.
+   Kerkrade, The Netherlands, 5–7 July 2006.  
+   doi:[10.1109/ICALT.2006.1652477](https://doi.org/10.1109/ICALT.2006.1652477)
+
+---
+
+## Find me online
+
+- [X profile](https://x.com/jalam1001) — Posts and threads on AI, health, and science
+- [LinkedIn profile](https://www.linkedin.com/in/jalam1001) — Professional profile
+- [GitHub profile](https://github.com/Jalam1001) — Code, web apps, and Android apps
+- [Hugging Face profile](https://huggingface.co/Javedalam) — AI models, datasets and Spaces
+
+---
+
+## Repository
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Bio page served by GitHub Pages |
+| `ja.svg` | JA monogram |
+| `og-image.png` | Open Graph / Twitter card image (1200×630) |
+| `cv.pdf` | Downloadable CV, generated from the page |
+| `scripts/generate_assets.py` | Regenerates `cv.pdf` and `og-image.png` |
+
+To preview locally, open `index.html` in a browser or serve the folder:
+
+```bash
+python3 -m http.server 8000 --directory .
+```
+
+To regenerate the CV and social-card image (requires Python and Playwright with Chromium):
+
+```bash
+python3 scripts/generate_assets.py
+```
+
+GitHub Pages is served from the `main` branch, site root, at [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/).

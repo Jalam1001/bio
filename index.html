@@ -4,73 +4,442 @@
   <meta charset="UTF-8" />
   <title>Javed Alam | Professor Emeritus</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic and professional biography of Javed Alam, Professor Emeritus of Civil and Environmental Engineering at Youngstown State University. Appointments, awards, publications, and recent interactive science, visual, and health web apps." />
+  <link rel="canonical" href="https://jalam1001.github.io/bio/" />
+  <link rel="icon" href="ja.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Javed Alam | Professor Emeritus" />
+  <meta property="og:description" content="Professor Emeritus of Civil and Environmental Engineering at Youngstown State University. Appointments, awards, publications, and recent interactive science, visual, and health web apps." />
+  <meta property="og:url" content="https://jalam1001.github.io/bio/" />
+  <meta property="og:image" content="https://jalam1001.github.io/bio/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Javed Alam, Professor Emeritus, Civil and Environmental Engineering, Youngstown State University" />
+  <meta property="og:site_name" content="Javed Alam" />
+  <meta property="profile:first_name" content="Javed" />
+  <meta property="profile:last_name" content="Alam" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Javed Alam | Professor Emeritus" />
+  <meta name="twitter:description" content="Professor Emeritus of Civil and Environmental Engineering at Youngstown State University. Appointments, awards, publications, and recent interactive science, visual, and health web apps." />
+  <meta name="twitter:image" content="https://jalam1001.github.io/bio/og-image.png" />
+  <meta name="twitter:image:alt" content="Javed Alam, Professor Emeritus, Civil and Environmental Engineering, Youngstown State University" />
+
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Javed Alam",
+    "jobTitle": "Professor Emeritus",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Youngstown State University"
+    },
+    "url": "https://jalam1001.github.io/bio/",
+    "sameAs": [
+      "https://x.com/jalam1001",
+      "https://www.linkedin.com/in/jalam1001",
+      "https://github.com/Jalam1001",
+      "https://huggingface.co/Javedalam"
+    ]
+  }
+  </script>
+
   <style>
+    :root {
+      --bg: #ffffff;
+      --text: #222222;
+      --muted: #555555;
+      --meta: #666666;
+      --border: #dddddd;
+      --accent: #1a4a8a;
+      --card-bg: #ffffff;
+      --card-border: #e4e4e4;
+      --btn-fg: #1a4a8a;
+      --btn-hover-fg: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141414;
+        --text: #eeeeee;
+        --muted: #b4b4b4;
+        --meta: #a3a3a3;
+        --border: #3a3a3a;
+        --accent: #8bb4e3;
+        --card-bg: #1c1c1c;
+        --card-border: #333333;
+        --btn-fg: #8bb4e3;
+        --btn-hover-fg: #141414;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { color-scheme: light dark; }
+
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       max-width: 900px;
       margin: 40px auto;
-      padding: 0 20px;
+      padding: 0 20px 3rem;
       line-height: 1.6;
-      color: #222;
+      color: var(--text);
+      background: var(--bg);
     }
+
     h1 {
       font-size: 2.2rem;
-      margin-bottom: 0.2rem;
+      margin: 0 0 0.2rem;
+      line-height: 1.2;
     }
+
     h2 {
       margin-top: 2.2rem;
-      border-bottom: 1px solid #ddd;
+      border-bottom: 1px solid var(--border);
       padding-bottom: 0.3rem;
     }
+
     h3 {
       margin-bottom: 0.2rem;
     }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .identity {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      min-width: 0;
+    }
+
+    .monogram {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 72px;
+      border-radius: 50%;
+      display: block;
+    }
+
     .subtitle {
       font-size: 1.1rem;
-      color: #555;
-      margin-bottom: 1.5rem;
+      color: var(--muted);
+      margin: 0;
     }
+
+    .cv-button {
+      display: inline-block;
+      border: 1px solid var(--accent);
+      color: var(--btn-fg);
+      background: transparent;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      align-self: center;
+    }
+
+    .cv-button:hover,
+    .cv-button:focus {
+      background: var(--accent);
+      color: var(--btn-hover-fg);
+      text-decoration: none;
+    }
+
     ul {
       margin-left: 1.2rem;
     }
+
     .meta {
-      color: #666;
+      color: var(--meta);
       font-size: 0.95rem;
     }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.9rem;
+    }
+
+    .work-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 0.95rem 1.05rem 1.05rem;
+    }
+
+    .work-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 650;
+      line-height: 1.35;
+    }
+
+    .work-card h3 a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .work-card h3 a:hover,
+    .work-card h3 a:focus {
+      text-decoration: underline;
+    }
+
+    .work-card p {
+      margin: 0;
+      color: var(--meta);
+      font-size: 0.95rem;
+    }
+
+    .work-card .also {
+      display: block;
+      margin-top: 0.4rem;
+      font-size: 0.9rem;
+    }
+
     .profiles {
       list-style: none;
       margin-left: 0;
       padding-left: 0;
     }
+
     .profiles li {
       margin-bottom: 0.55rem;
     }
+
     .profiles a {
-      color: #1a4a8a;
+      color: var(--accent);
       font-weight: 600;
       text-decoration: none;
     }
+
     .profiles a:hover,
     .profiles a:focus {
       text-decoration: underline;
+    }
+
+    .pub-doi {
+      white-space: nowrap;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        margin: 24px auto;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+      .identity {
+        align-items: flex-start;
+      }
+      .monogram {
+        width: 60px;
+        height: 60px;
+        flex-basis: 60px;
+        margin-top: 0.15rem;
+      }
+      .subtitle {
+        font-size: 1rem;
+      }
+      .site-header {
+        align-items: stretch;
+      }
+      .cv-button {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media print {
+      :root {
+        --bg: #ffffff;
+        --text: #000000;
+        --muted: #444444;
+        --meta: #444444;
+        --border: #cccccc;
+        --accent: #1a4a8a;
+        --card-bg: #ffffff;
+        --card-border: #cccccc;
+      }
+
+      html { color-scheme: light; }
+
+      body {
+        margin: 0;
+        max-width: none;
+        padding: 0;
+        background: #fff;
+        color: #000;
+        font-size: 9.6pt;
+        line-height: 1.38;
+      }
+
+      p { margin: 0.45em 0; }
+
+      .cv-button { display: none !important; }
+
+      .site-header {
+        margin-bottom: 0.45rem;
+        flex-wrap: nowrap;
+      }
+
+      .monogram {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+      }
+
+      h1 { font-size: 16.5pt; }
+
+      .subtitle { font-size: 10pt; }
+
+      h2 {
+        margin-top: 0.62rem;
+        margin-bottom: 0.22rem;
+        font-size: 11.5pt;
+        break-after: avoid;
+        break-inside: avoid;
+      }
+
+      h3 {
+        margin-top: 0.45rem;
+        break-after: avoid;
+      }
+
+      h2 + *,
+      h3 + * {
+        break-before: avoid;
+      }
+
+      a {
+        color: #1a4a8a;
+        text-decoration: none;
+      }
+
+      .work-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.38rem;
+        margin-top: 0.4rem;
+      }
+
+      .work-card {
+        padding: 0.38rem 0.5rem;
+        break-inside: avoid;
+      }
+
+      .work-card h3 { font-size: 10pt; }
+      .work-card p { font-size: 8.8pt; }
+      .work-card .also { margin-top: 0.2rem; font-size: 8.8pt; }
+
+      ul, ol {
+        margin-top: 0.25rem;
+        margin-bottom: 0.25rem;
+      }
+
+      ol li,
+      ul li {
+        break-inside: avoid;
+      }
+
+      .profiles {
+        break-inside: avoid;
+      }
+
+      .profiles li {
+        margin-bottom: 0.12rem;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.5in;
+      }
     }
   </style>
 </head>
 <body>
 
-<h1>Javed Alam</h1>
-<div class="subtitle">
-  Professor Emeritus, Civil & Environmental Engineering<br>
-  Youngstown State University · Youngstown, Ohio, USA
-</div>
+<header class="site-header">
+  <div class="identity">
+    <img class="monogram" src="ja.svg" width="72" height="72" alt="JA monogram" />
+    <div>
+      <h1>Javed Alam</h1>
+      <p class="subtitle">
+        Professor Emeritus, Civil &amp; Environmental Engineering<br>
+        Youngstown State University · Youngstown, Ohio, USA
+      </p>
+    </div>
+  </div>
+  <a class="cv-button" href="cv.pdf">Download CV (PDF)</a>
+</header>
 
 <h2>Summary</h2>
 <p>
 I am a Professor Emeritus of Civil and Environmental Engineering at Youngstown State University with over four decades of experience in engineering education, research, and academic leadership. My career spans structural mechanics, computational methods, and early applications of artificial neural networks in civil engineering.
 </p>
 <p>
-I have been actively engaged in advancing engineering education through the integration of computational tools, web technologies, and innovative instructional methods since the early era of the World Wide Web.
+I have been actively engaged in advancing engineering education through the integration of computational tools, web technologies, and innovative instructional methods since the early era of the World Wide Web. I now build interactive science, visual and health web and Android apps with AI agents.
 </p>
+
+<h2>Recent work</h2>
+<div class="work-grid">
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/visual-perception-lab/" target="_blank" rel="noopener">Visual Perception Lab</a></h3>
+    <p>An interactive website, PWA and Android app about how humans see: illusions, Magic Eye, reversible motion, attention, color and light, and the visual brain.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/fractal-explorer/" target="_blank" rel="noopener">Fractal Explorer</a></h3>
+    <p>A browser-based explorer of the Mandelbrot set, Julia sets, and other classic fractals.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/psychedelic-visions/" target="_blank" rel="noopener">Psychedelic Visions</a></h3>
+    <p>Living geometry and generative music: kaleidoscopes, fractals, Islamic geometry, living carpets, and mandalas.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/breathwork/" target="_blank" rel="noopener">BreathWork</a></h3>
+    <p>Guided breathing-meditation website (HTML, JavaScript, PWA) and Android app (Kotlin, Jetpack Compose).</p>
+    <a class="also" href="https://jalam1001.github.io/breathwork-hindi/" target="_blank" rel="noopener">Also in Hindi</a>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/memory-in-old-age/" target="_blank" rel="noopener">Memory in Old Age</a></h3>
+    <p>An interactive site on memory in older age, covering causes of decline, ways to improve, self-tests, and memory games.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/iching-living-oracle/" target="_blank" rel="noopener">I Ching — The Living Oracle</a></h3>
+    <p>An offline-first I Ching web app, PWA and Android app, with plain-English readings of the 64 hexagrams and 384 lines.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/" target="_blank" rel="noopener">The Oldest Law of Power</a></h3>
+    <p>A monograph on how engineering capacity has shaped human hierarchy and national power, from early tools to modern AI.</p>
+  </article>
+</div>
 
 <h2>Professional Interests</h2>
 <ul>
@@ -82,7 +451,7 @@ I have been actively engaged in advancing engineering education through the inte
 
 <h2>Academic Appointments</h2>
 <h3>Youngstown State University</h3>
-<p class="meta">Department of Civil & Environmental Engineering</p>
+<p class="meta">Department of Civil &amp; Environmental Engineering</p>
 <ul>
   <li>Professor Emeritus — May 2015 – Present</li>
   <li>Professor — September 1993 – May 2015</li>
@@ -107,19 +476,14 @@ I have been actively engaged in advancing engineering education through the inte
 
 <h2>Awards</h2>
 <ul>
-  <li>Distinguished Professor Award, Youngstown State University — 1986–1987</li>
-  <li>Distinguished Professor Award, Youngstown State University — 1994–1995</li>
-  <li>Distinguished Professor Award, Youngstown State University — 1999–2000</li>
-  <li>Distinguished Professor Award, Youngstown State University — 2005–2006</li>
+  <li>Distinguished Professor Award, Youngstown State University — 1986–87, 1994–95, 1999–2000, 2005–06</li>
 </ul>
 
 <h2>NSF Grants</h2>
 <ul>
   <li>
     <strong>CCLI-EMD: Development of a Finite Element Method Learning Environment for Undergraduates</strong> — $74,999<br>
-    <span class="meta">
-      I contributed as a Co-Principal Investigator; due to technical reasons, I withheld my name from the formal proposal submission and acted as a consultant.
-    </span>
+    <span class="meta">Contributed as co-developer and consultant.</span>
   </li>
   <li>
     <strong>Developing an Instructional Opticaldisc Production Laboratory for Industrial and Civil Engineering</strong> — $11,255
@@ -136,24 +500,27 @@ I have been actively engaged in advancing engineering education through the inte
     </span>
   </li>
   <li>
-    <strong>Multimedia-Aided Prototype e-Learning (MAPeL) Modules for Teaching the Fundamentals of the Finite Element Method</strong><br>
+    <strong><a href="https://doi.org/10.18260/1-2--2432" target="_blank" rel="noopener">Multimedia-Aided Prototype e-Learning (MAPeL) Modules for Teaching the Fundamentals of the Finite Element Method</a></strong><br>
     V. S. Aluri, J. Alam, J. J. Rencis<br>
     <span class="meta">
       Proceedings of the ASEE Annual Conference and Exposition, Honolulu, HI, 2007.
+      <a class="pub-doi" href="https://doi.org/10.18260/1-2--2432" target="_blank" rel="noopener">doi:10.18260/1-2--2432</a>
     </span>
   </li>
   <li>
-    <strong>Online Multimedia-Based e-Lecture Interface Using Human-Like Animated Pedagogical Agent for Effective Dissemination of the Finite Element Method</strong><br>
+    <strong><a href="https://doi.org/10.18260/1-2--147" target="_blank" rel="noopener">Online Multimedia-Based e-Lecture Interface Using Human-Like Animated Pedagogical Agent for Effective Dissemination of the Finite Element Method</a></strong><br>
     V. S. Aluri, J. J. Rencis, J. Alam<br>
     <span class="meta">
       Proceedings of the ASEE Annual Conference and Exposition, Chicago, IL, 2006.
+      <a class="pub-doi" href="https://doi.org/10.18260/1-2--147" target="_blank" rel="noopener">doi:10.18260/1-2--147</a>
     </span>
   </li>
   <li>
-    <strong>eLearning, Interactive Hypermedia, Neuroscience and Digital Learning Module Creation</strong><br>
+    <strong><a href="https://doi.org/10.1109/ICALT.2006.1652477" target="_blank" rel="noopener">eLearning, Interactive Hypermedia, Neuroscience and Digital Learning Module Creation</a></strong><br>
     Javed Alam<br>
     <span class="meta">
       Proceedings of the 6th IEEE International Conference on Advanced Learning Technologies (ICALT 2006), Kerkrade, The Netherlands, 5–7 July 2006.
+      <a class="pub-doi" href="https://doi.org/10.1109/ICALT.2006.1652477" target="_blank" rel="noopener">doi:10.1109/ICALT.2006.1652477</a>
     </span>
   </li>
 </ol>
