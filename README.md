@@ -4,6 +4,7 @@
 Youngstown State University · Youngstown, Ohio, USA
 
 **Live site:** [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/)  
+**Source on GitHub:** [github.com/Jalam1001/bio](https://github.com/Jalam1001/bio)  
 **CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)  
 **Detailed research bio:** [HTML](https://jalam1001.github.io/bio/research-bio.html) · [PDF](https://jalam1001.github.io/bio/research-bio.pdf)
 
