@@ -108,7 +108,24 @@ I have been actively engaged in advancing engineering education through the inte
    Javed Alam  
    *Proceedings of the 6th IEEE International Conference on Advanced Learning Technologies (ICALT 2006)*,  
    Kerkrade, The Netherlands, 5–7 July 2006.  
-   doi:[10.1109/ICALT.2006.1652477](https://doi.org/10.1109/ICALT.2006.1652477)
+   doi:[10.1109/ICALT.2006.1652477](https://doi.org/10.1109/ICALT.2006.1652477)  
+   [Slides: ICALT 2006 conference presentation](https://www.slideshare.net/slideshow/icalt06presentationforslideshare/250143)
+
+---
+
+## NASA Technical Memoranda
+
+1. **[Application of artificial neural networks in nonlinear analysis of trusses](https://ntrs.nasa.gov/citations/19930002215)**  
+   J. Alam, L. Berke  
+   NASA TM-105319, 1991.
+
+2. **[Functional approximation using artificial neural networks in structural mechanics](https://ntrs.nasa.gov/citations/19940006782)**  
+   Javed Alam, Laszlo Berke  
+   NASA TM-105820, 1993.
+
+3. **[Material Data Representation of Hysteresis Loops for Hastelloy X Using Artificial Neural Networks](https://ntrs.nasa.gov/citations/19940019078)**  
+   Javed Alam, Laszlo Berke, Pappu L. N. Murthy  
+   NASA TM-105990, 1993.
 
 ---
 
