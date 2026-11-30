@@ -151,6 +151,12 @@ I have been actively engaged in advancing engineering education through the inte
 - [Hugging Face profile](https://huggingface.co/Javedalam) — AI models, datasets and Spaces
 - [Google Colab](https://colab.research.google.com/)
 
+## Teaching and archived work
+
+- [Archived YSU faculty profile](https://web.archive.org/web/20041213031805/http://www.eng.ysu.edu/~jalam/) — An early faculty home page at Youngstown State University, preserved by the Wayback Machine.
+- [Archived online course: ENGR 6924, Computer Based Tools for Engineers](https://web.archive.org/web/20110531161343/http://www.eng.ysu.edu/~jalam/engr6924s10/) — An online course on engineering computation, preserved by the Wayback Machine.
+- [Archived YSU College of Engineering website](https://web.archive.org/web/20041230094851/http://www.eng.ysu.edu/) — The college’s first engineering website, established in the 1990s on a server running from his office.
+
 ---
 
 ## Repository
