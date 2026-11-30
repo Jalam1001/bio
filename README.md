@@ -6,7 +6,8 @@ Youngstown State University · Youngstown, Ohio, USA
 **Live site:** [https://jalam1001.github.io/bio/](https://jalam1001.github.io/bio/)  
 **Source on GitHub:** [github.com/Jalam1001/bio](https://github.com/Jalam1001/bio)  
 **CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)  
-**Detailed research bio:** [HTML](https://jalam1001.github.io/bio/research-bio.html) · [PDF](https://jalam1001.github.io/bio/research-bio.pdf)
+**Detailed research bio:** [HTML](https://jalam1001.github.io/bio/research-bio.html) · [PDF](https://jalam1001.github.io/bio/research-bio.pdf)  
+**Article:** [Beyond the Computing Pyramid](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) · [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf)
 
 This repository is the source for a personal academic and professional biography, published with GitHub Pages from the `main` branch.
 
@@ -31,6 +32,12 @@ I have been actively engaged in advancing engineering education through the inte
 - [Memory in Old Age](https://jalam1001.github.io/memory-in-old-age/) — An interactive site on memory in older age, covering causes of decline, ways to improve, self-tests, and memory games.
 - [I Ching — The Living Oracle](https://jalam1001.github.io/iching-living-oracle/) — An offline-first I Ching web app, PWA and Android app, with plain-English readings of the 64 hexagrams and 384 lines.
 - [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) — A monograph on how engineering capacity has shaped human hierarchy and national power, from early tools to modern AI.
+
+---
+
+## Articles
+
+- [Beyond the Computing Pyramid: The Emerging Age of Distributed Intelligence](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) — From centralized computing power to human-intent-driven ecosystems of intelligent devices. Also available as a [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf).
 
 ---
 
@@ -147,6 +154,7 @@ I have been actively engaged in advancing engineering education through the inte
 | `index.html` | Bio page served by GitHub Pages |
 | `research-bio.html` | Detailed academic biography and reconstructed research bibliography |
 | `research-bio.pdf` | Typeset PDF of the detailed research bio, generated from the HTML |
+| `articles/beyond-the-computing-pyramid/` | Essay: *Beyond the Computing Pyramid: The Emerging Age of Distributed Intelligence* (HTML, PDF, and poster) |
 | `ja.svg` | JA monogram |
 | `og-image.png` | Open Graph / Twitter card image (1200×630) |
 | `cv.pdf` | Downloadable CV, generated from the page |
