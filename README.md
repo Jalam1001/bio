@@ -7,7 +7,7 @@ Youngstown State University · Youngstown, Ohio, USA
 **Source on GitHub:** [github.com/Jalam1001/bio](https://github.com/Jalam1001/bio)  
 **CV:** [Download CV (PDF)](https://jalam1001.github.io/bio/cv.pdf)  
 **Detailed research bio:** [HTML](https://jalam1001.github.io/bio/research-bio.html) · [PDF](https://jalam1001.github.io/bio/research-bio.pdf)  
-**Article:** [Beyond the Computing Pyramid](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) · [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf)
+**Articles:** [Beyond the Computing Pyramid](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) · [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf) · [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) · [PDF](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/The-Oldest-Law-of-Power-v0.2.pdf)
 
 This repository is the source for a personal academic and professional biography, published with GitHub Pages from the `main` branch.
 
@@ -38,6 +38,7 @@ I have been actively engaged in advancing engineering education through the inte
 ## Articles
 
 - [Beyond the Computing Pyramid: The Emerging Age of Distributed Intelligence](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) — From centralized computing power to human-intent-driven ecosystems of intelligent devices. Also available as a [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf).
+- [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) — Technology, Human Hierarchy, and the Architecture of the Emerging Global Order. Also available as a [PDF](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/The-Oldest-Law-of-Power-v0.2.pdf).
 
 ---
 
@@ -138,12 +139,17 @@ I have been actively engaged in advancing engineering education through the inte
 
 ---
 
-## Find me online
+## Social media presence
 
 - [X profile](https://x.com/jalam1001) — Posts and threads on AI, health, and science
 - [LinkedIn profile](https://www.linkedin.com/in/jalam1001) — Professional profile
+- [YouTube](https://youtube.com/@jalam1001)
+
+## Software developer presence
+
 - [GitHub profile](https://github.com/Jalam1001) — Code, web apps, and Android apps
 - [Hugging Face profile](https://huggingface.co/Javedalam) — AI models, datasets and Spaces
+- [Google Colab](https://colab.research.google.com/)
 
 ---
 
