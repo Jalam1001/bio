@@ -134,6 +134,29 @@
       word-break: break-word;
     }
 
+    .meta {
+      color: var(--meta);
+      font-size: 0.95rem;
+    }
+
+    .profiles {
+      list-style: none;
+      margin-left: 0;
+      padding-left: 0;
+    }
+
+    .profiles li {
+      margin-bottom: 0.55rem;
+    }
+
+    .profiles a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .profiles a:hover, .profiles a:focus { text-decoration: underline; }
+
     .page-footer {
       margin-top: 2.4rem;
       padding-top: 0.8rem;
@@ -157,6 +180,7 @@
         --bg: #ffffff;
         --text: #000000;
         --muted: #444444;
+        --meta: #444444;
         --border: #cccccc;
         --accent: #1a4a8a;
       }
@@ -193,6 +217,8 @@
         break-inside: avoid;
       }
       a { color: #1a4a8a; text-decoration: none; }
+      .profiles { break-inside: avoid; }
+      .profiles li { margin-bottom: 0.12rem; }
       .page-footer { display: none; }
       @page {
         size: letter;
@@ -350,6 +376,36 @@
 <h2>Conclusion and archival limitations</h2>
 <p>The reconstructed record comprises 19 publication or report entries, including four NASA reports, one documented NSF project, one recalled NSF project, and national and international conference and professional service activities. Three conference-to-journal pairs are grouped to avoid duplication. Possible overlap between ANNIE ’91 and the NASA reports remains unresolved.</p>
 <p>This edition incorporates the corrections from the preceding link-verification discussion, including the educational qualifications, NASA Contractor Report CR-168125 and the specific IEETeL 2012 committee. The erroneous NASA JOVE link to a summer faculty fellowship report has been omitted. Individual ASEE pages sometimes returned access restrictions, but the author index corroborated the titles; some other links were supported by indexes rather than directly opened. General archival links and unresolved historical records have not all been independently verified. No fresh web verification was performed during PDF production. The document is a reconstructed biography, not an exhaustive or fully authenticated curriculum vitae.</p>
+
+<h2>Social media presence</h2>
+<ul class="profiles">
+  <li>
+    <a href="https://x.com/jalam1001" target="_blank" rel="noopener">X profile</a>
+    <span class="meta"> — Posts and threads on AI, health, and science</span>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/in/jalam1001" target="_blank" rel="noopener">LinkedIn profile</a>
+    <span class="meta"> — Professional profile</span>
+  </li>
+  <li>
+    <a href="https://youtube.com/@jalam1001" target="_blank" rel="noopener">YouTube</a>
+  </li>
+</ul>
+
+<h2>Software developer presence</h2>
+<ul class="profiles">
+  <li>
+    <a href="https://github.com/Jalam1001" target="_blank" rel="noopener">GitHub profile</a>
+    <span class="meta"> — Code, web apps, and Android apps</span>
+  </li>
+  <li>
+    <a href="https://huggingface.co/Javedalam" target="_blank" rel="noopener">Hugging Face profile</a>
+    <span class="meta"> — AI models, datasets and Spaces</span>
+  </li>
+  <li>
+    <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Google Colab</a>
+  </li>
+</ul>
 
 <p class="page-footer no-print">
   <a href="index.html">← Main bio</a>
