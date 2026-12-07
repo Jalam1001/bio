@@ -25,12 +25,15 @@ I have been actively engaged in advancing engineering education through the inte
 
 ## Recent work
 
+- [Philosophy and Knowledge](https://jalam1001.github.io/philosophy-and-knowledge/) — Six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.
+- [Mechanical Vibrations](https://jalam1001.github.io/mechanical-vibrations/) — An interactive engineering textbook on mechanical vibrations, from physical systems and mathematical modeling to computational simulations.
+- [The Energy of Life](https://jalam1001.github.io/the-energy-of-life/) — A living monograph on how the human body produces and uses energy, and how that capacity relates to health and chronic disease.
 - [Visual Perception Lab](https://jalam1001.github.io/visual-perception-lab/) — An interactive website, PWA and Android app about how humans see: illusions, Magic Eye, reversible motion, attention, color and light, and the visual brain.
 - [Fractal Explorer](https://jalam1001.github.io/fractal-explorer/) — A browser-based explorer of the Mandelbrot set, Julia sets, and other classic fractals.
 - [Psychedelic Visions](https://jalam1001.github.io/psychedelic-visions/) — Living geometry and generative music: kaleidoscopes, fractals, Islamic geometry, living carpets, and mandalas.
 - [BreathWork](https://jalam1001.github.io/breathwork/) — Guided breathing-meditation website (HTML, JavaScript, PWA) and Android app (Kotlin, Jetpack Compose). [Also in Hindi](https://jalam1001.github.io/breathwork-hindi/).
 - [Memory in Old Age](https://jalam1001.github.io/memory-in-old-age/) — An interactive site on memory in older age, covering causes of decline, ways to improve, self-tests, and memory games.
-- [I Ching — The Living Oracle](https://jalam1001.github.io/iching-living-oracle/) — An offline-first I Ching web app, PWA and Android app, with plain-English readings of the 64 hexagrams and 384 lines.
+- [I Ching — The Living Oracle](https://jalam1001.github.io/i-ching-living-oracle/) — An offline-first I Ching web app, PWA and Android app, with plain-English readings of the 64 hexagrams and 384 lines.
 - [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) — A monograph on how engineering capacity has shaped human hierarchy and national power, from early tools to modern AI.
 
 ---
