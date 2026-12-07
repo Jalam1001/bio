@@ -393,6 +393,13 @@
       .work-card h3 { font-size: 10pt; }
       .work-card p { font-size: 8.8pt; }
       .work-card .also { margin-top: 0.2rem; font-size: 8.8pt; }
+      .work-card h3 a[href]::after,
+      .work-card .also[href]::after {
+        content: " (" attr(href) ")";
+        font-weight: 400;
+        font-size: 7.8pt;
+        word-break: break-all;
+      }
 
       ul, ol {
         margin-top: 0.25rem;
