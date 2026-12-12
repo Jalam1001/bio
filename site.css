@@ -183,6 +183,14 @@ details.sub[open] > summary { padding-bottom: 0.15rem; }
 .article-entry h3 { margin-bottom: 0.1rem; }
 .article-entry p { margin: 0.25em 0; }
 
+/* ---------- article thumbnail ---------- */
+.has-thumb { display: flex; gap: 0.9rem; align-items: flex-start; }
+.has-thumb .article-text { flex: 1 1 auto; min-width: 0; }
+.has-thumb .article-text > :first-child { margin-top: 0; }
+.article-thumb { flex: 0 0 84px; display: block; }
+.article-thumb img { display: block; width: 84px; height: auto; border-radius: 6px; border: 1px solid var(--border); }
+@media (min-width: 600px) { .article-thumb { flex-basis: 110px; } .article-thumb img { width: 110px; } }
+
 /* ---------- recent-work cards ---------- */
 .work-grid { display: grid; grid-template-columns: 1fr; gap: 0.7rem; margin-top: 0.4rem; }
 .work-card {
@@ -274,6 +282,8 @@ details.sub[open] > summary { padding-bottom: 0.15rem; }
   .profiles { break-inside: avoid; }
   .profiles li { margin-bottom: 0.12rem; padding: 0; border-top: 0; }
   .entry, .article-entry { padding: 0; border-top: 0; }
+  .article-thumb { flex-basis: 0.95in; }
+  .article-thumb img { width: 0.95in; }
   .ref { font-size: 9pt; break-before: avoid; break-inside: avoid; margin: 0.25rem 0 0.4rem; }
   .page-footer { display: none; }
   .doc-links.bottom { margin: 0.8rem 0 0; padding-top: 0.4rem; }

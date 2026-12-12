@@ -42,6 +42,7 @@ I have been actively engaged in advancing engineering education through the inte
 
 ## Articles
 
+- [Muhammad Iqbal: From Indian Patriotism to Muslim Nationalism — Nietzsche, the Superman, and the Sufi Ideal of Human Perfection](https://jalam1001.github.io/philosophy-and-knowledge/muhammad-iqbal.html) — A thinker essay on how Iqbal moved from Indian patriotism to Muslim nationalism, and on his engagement with Nietzsche’s Übermensch, the Sufi ideal of Insān al-Kāmil, Rumi and Khudi, and Teilhard de Chardin. Illustrated poster: [articles/muhammad-iqbal/iqbal-poster.jpg](articles/muhammad-iqbal/iqbal-poster.jpg).
 - [Beyond the Computing Pyramid: The Emerging Age of Distributed Intelligence](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/) — From centralized computing power to human-intent-driven ecosystems of intelligent devices. Also available as a [PDF](https://jalam1001.github.io/bio/articles/beyond-the-computing-pyramid/beyond-the-computing-pyramid.pdf).
 - [The Oldest Law of Power](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/) — Technology, Human Hierarchy, and the Architecture of the Emerging Global Order. Also available as a [PDF](https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/The-Oldest-Law-of-Power-v0.2.pdf).
 
