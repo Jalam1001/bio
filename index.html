@@ -26,8 +26,8 @@
   <meta name="twitter:image" content="https://jalam1001.github.io/bio/og-image.png" />
   <meta name="twitter:image:alt" content="Javed Alam, Professor Emeritus, Civil and Environmental Engineering, Youngstown State University" />
 
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#11161b" media="(prefers-color-scheme: dark)" />
 
   <script type="application/ld+json">
   {
@@ -50,399 +50,9 @@
   }
   </script>
 
-  <style>
-    :root {
-      --bg: #ffffff;
-      --text: #222222;
-      --muted: #555555;
-      --meta: #666666;
-      --border: #dddddd;
-      --accent: #1a4a8a;
-      --card-bg: #ffffff;
-      --card-border: #e4e4e4;
-      --btn-fg: #1a4a8a;
-      --btn-hover-fg: #ffffff;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141414;
-        --text: #eeeeee;
-        --muted: #b4b4b4;
-        --meta: #a3a3a3;
-        --border: #3a3a3a;
-        --accent: #8bb4e3;
-        --card-bg: #1c1c1c;
-        --card-border: #333333;
-        --btn-fg: #8bb4e3;
-        --btn-hover-fg: #141414;
-      }
-    }
-
-    * { box-sizing: border-box; }
-
-    html { color-scheme: light dark; }
-
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px 3rem;
-      line-height: 1.6;
-      color: var(--text);
-      background: var(--bg);
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      margin: 0 0 0.2rem;
-      line-height: 1.2;
-    }
-
-    h2 {
-      margin-top: 2.2rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.3rem;
-    }
-
-    h3 {
-      margin-bottom: 0.2rem;
-    }
-
-    .article-entry + .article-entry {
-      margin-top: 1.2rem;
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    a:hover,
-    a:focus {
-      text-decoration: underline;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    .site-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 1.25rem 1.5rem;
-      margin-bottom: 1.5rem;
-      flex-wrap: wrap;
-    }
-
-    .identity {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      min-width: 0;
-    }
-
-    .monogram {
-      width: 72px;
-      height: 72px;
-      flex: 0 0 72px;
-      border-radius: 50%;
-      display: block;
-    }
-
-    .subtitle {
-      font-size: 1.1rem;
-      color: var(--muted);
-      margin: 0;
-    }
-
-    .cv-button {
-      display: inline-block;
-      border: 1px solid var(--accent);
-      color: var(--btn-fg);
-      background: transparent;
-      padding: 0.45rem 0.9rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      white-space: nowrap;
-      align-self: center;
-    }
-
-    .cv-button:hover,
-    .cv-button:focus {
-      background: var(--accent);
-      color: var(--btn-hover-fg);
-      text-decoration: none;
-    }
-
-    ul {
-      margin-left: 1.2rem;
-    }
-
-    .meta {
-      color: var(--meta);
-      font-size: 0.95rem;
-    }
-
-    .work-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.85rem;
-      margin-top: 0.9rem;
-    }
-
-    .work-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 8px;
-      padding: 0.95rem 1.05rem 1.05rem;
-    }
-
-    .work-card h3 {
-      margin: 0 0 0.35rem;
-      font-size: 1.05rem;
-      font-weight: 650;
-      line-height: 1.35;
-    }
-
-    .work-card h3 a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .work-card h3 a:hover,
-    .work-card h3 a:focus {
-      text-decoration: underline;
-    }
-
-    .work-card p {
-      margin: 0;
-      color: var(--meta);
-      font-size: 0.95rem;
-    }
-
-    .work-card .also {
-      display: block;
-      margin-top: 0.4rem;
-      font-size: 0.9rem;
-    }
-
-    .profiles {
-      list-style: none;
-      margin-left: 0;
-      padding-left: 0;
-    }
-
-    .profiles li {
-      margin-bottom: 0.55rem;
-    }
-
-    .profiles a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .profiles a:hover,
-    .profiles a:focus {
-      text-decoration: underline;
-    }
-
-    .pub-doi {
-      white-space: nowrap;
-    }
-
-    .doc-links {
-      margin: 0 0 1.4rem;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-
-    .doc-links a {
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .doc-links a:hover,
-    .doc-links a:focus {
-      text-decoration: underline;
-    }
-
-    .doc-links.bottom {
-      margin: 2.2rem 0 0;
-      padding-top: 0.8rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .doc-links.source {
-      margin-top: 0.35rem;
-      margin-bottom: 0;
-      padding-top: 0;
-      border-top: none;
-    }
-
-    @media (max-width: 560px) {
-      body {
-        margin: 24px auto;
-      }
-      h1 {
-        font-size: 1.7rem;
-      }
-      .identity {
-        align-items: flex-start;
-      }
-      .monogram {
-        width: 60px;
-        height: 60px;
-        flex-basis: 60px;
-        margin-top: 0.15rem;
-      }
-      .subtitle {
-        font-size: 1rem;
-      }
-      .site-header {
-        align-items: stretch;
-      }
-      .cv-button {
-        width: 100%;
-        text-align: center;
-      }
-    }
-
-    @media print {
-      :root {
-        --bg: #ffffff;
-        --text: #000000;
-        --muted: #444444;
-        --meta: #444444;
-        --border: #cccccc;
-        --accent: #1a4a8a;
-        --card-bg: #ffffff;
-        --card-border: #cccccc;
-      }
-
-      html { color-scheme: light; }
-
-      body {
-        margin: 0;
-        max-width: none;
-        padding: 0;
-        background: #fff;
-        color: #000;
-        font-size: 9.6pt;
-        line-height: 1.38;
-      }
-
-      p { margin: 0.45em 0; }
-
-      .cv-button { display: none !important; }
-      .no-print { display: none !important; }
-
-      .site-header {
-        margin-bottom: 0.45rem;
-        flex-wrap: nowrap;
-      }
-
-      .monogram {
-        width: 48px;
-        height: 48px;
-        flex-basis: 48px;
-      }
-
-      h1 { font-size: 16.5pt; }
-
-      .subtitle { font-size: 10pt; }
-
-      h2 {
-        margin-top: 0.62rem;
-        margin-bottom: 0.22rem;
-        font-size: 11.5pt;
-        break-after: avoid;
-        break-inside: avoid;
-      }
-
-      h3 {
-        margin-top: 0.45rem;
-        break-after: avoid;
-      }
-
-      h2 + *,
-      h3 + * {
-        break-before: avoid;
-      }
-
-      a {
-        color: #1a4a8a;
-        text-decoration: none;
-      }
-
-      .work-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 0.38rem;
-        margin-top: 0.4rem;
-      }
-
-      .work-card {
-        padding: 0.38rem 0.5rem;
-        break-inside: avoid;
-      }
-
-      .work-card h3 { font-size: 10pt; }
-      .work-card p { font-size: 8.8pt; }
-      .work-card .also { margin-top: 0.2rem; font-size: 8.8pt; }
-      .work-card h3 a[href]::after,
-      .work-card .also[href]::after {
-        content: " (" attr(href) ")";
-        font-weight: 400;
-        font-size: 7.8pt;
-        word-break: break-all;
-      }
-
-      ul, ol {
-        margin-top: 0.25rem;
-        margin-bottom: 0.25rem;
-      }
-
-      ol li,
-      ul li {
-        break-inside: avoid;
-      }
-
-      .tm-list {
-        break-inside: avoid;
-      }
-
-      h2:has(+ .tm-list) {
-        break-after: avoid;
-        break-inside: avoid;
-      }
-
-      .profiles {
-        break-inside: avoid;
-      }
-
-      .profiles li {
-        margin-bottom: 0.12rem;
-      }
-
-      @page {
-        size: letter;
-        margin: 0.5in;
-      }
-    }
-    .archive-url {
-      font-size: 0.85rem;
-      color: var(--meta);
-      overflow-wrap: anywhere;
-    }
-
-  </style>
+  <link rel="stylesheet" href="site.css" />
 </head>
 <body>
-
 <header class="site-header">
   <div class="identity">
     <img class="monogram" src="ja.svg" width="72" height="72" alt="JA monogram" />
@@ -459,6 +69,7 @@
 
 <p class="doc-links">Detailed research bio: <a href="research-bio.html">HTML</a> · <a href="research-bio.pdf">PDF</a></p>
 
+<section class="intro">
 <h2>Summary</h2>
 <p>
 I am a Professor Emeritus of Civil and Environmental Engineering at Youngstown State University with over four decades of experience in engineering education, research, and academic leadership. My career spans structural mechanics, computational methods, and early applications of artificial neural networks in civil engineering.
@@ -466,9 +77,25 @@ I am a Professor Emeritus of Civil and Environmental Engineering at Youngstown S
 <p>
 I have been actively engaged in advancing engineering education through the integration of computational tools, web technologies, and innovative instructional methods since the early era of the World Wide Web. I now build interactive science, visual and health web and Android apps with AI agents.
 </p>
+</section>
 
-<h2>Recent work</h2>
+<div class="toolbar no-print" hidden>
+  <span>Tap a heading to open it</span>
+  <button type="button" data-expand="all">Expand all</button>
+  <button type="button" data-expand="none">Collapse all</button>
+</div>
+<details class="sec" id="s-recent-work">
+<summary><h2>Recent work</h2></summary>
+<div class="sec-body">
 <div class="work-grid">
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/network-administrator/" target="_blank" rel="noopener">Network Administrator</a></h3>
+    <p>A native Android app that finds the devices on the network you are connected to, with their addresses, names and how each one answered; the product page has the APK download.</p>
+  </article>
+  <article class="work-card">
+    <h3><a href="https://jalam1001.github.io/pocket-scientific-computer/" target="_blank" rel="noopener">Pocket Scientific Computer</a></h3>
+    <p>An offline scientific calculator for phones and tablets, with a C math engine compiled to WebAssembly, graphing, complex numbers, statistics and unit conversion, as an installable web app and Android app.</p>
+  </article>
   <article class="work-card">
     <h3><a href="https://jalam1001.github.io/philosophy-and-knowledge/" target="_blank" rel="noopener">Philosophy and Knowledge</a></h3>
     <p>Six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.</p>
@@ -511,8 +138,12 @@ I have been actively engaged in advancing engineering education through the inte
     <p>A monograph on how engineering capacity has shaped human hierarchy and national power, from early tools to modern AI.</p>
   </article>
 </div>
+</div>
+</details>
 
-<h2>Articles</h2>
+<details class="sec" id="s-articles">
+<summary><h2>Articles</h2></summary>
+<div class="sec-body">
 <article class="article-entry">
   <h3><a href="articles/beyond-the-computing-pyramid/">Beyond the Computing Pyramid: The Emerging Age of Distributed Intelligence</a></h3>
   <p>From centralized computing power to human-intent-driven ecosystems of intelligent devices.</p>
@@ -523,16 +154,24 @@ I have been actively engaged in advancing engineering education through the inte
   <p>Technology, Human Hierarchy, and the Architecture of the Emerging Global Order</p>
   <p class="meta"><a href="https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/" target="_blank" rel="noopener">HTML</a> · <a href="https://jalam1001.github.io/Tools-Talent-and-Power-How-Engineering-Capacity-Shapes-Civilizational-Hierarchy/The-Oldest-Law-of-Power-v0.2.pdf" target="_blank" rel="noopener">PDF</a></p>
 </article>
+</div>
+</details>
 
-<h2>Professional Interests</h2>
+<details class="sec" id="s-professional-interests">
+<summary><h2>Professional Interests</h2></summary>
+<div class="sec-body">
 <ul>
   <li>Structural mechanics and computational modeling</li>
   <li>Engineering education and curriculum development</li>
   <li>Artificial neural networks in engineering applications</li>
   <li>Instructional technology and interactive learning systems</li>
 </ul>
+</div>
+</details>
 
-<h2>Academic Appointments</h2>
+<details class="sec" id="s-academic-appointments">
+<summary><h2>Academic Appointments</h2></summary>
+<div class="sec-body">
 <h3>Youngstown State University</h3>
 <p class="meta">Department of Civil &amp; Environmental Engineering</p>
 <ul>
@@ -541,28 +180,44 @@ I have been actively engaged in advancing engineering education through the inte
   <li>Associate Professor — September 1986 – June 1993</li>
   <li>Assistant Professor — September 1982 – June 1986</li>
 </ul>
+</div>
+</details>
 
-<h2>Visiting and Research Appointments</h2>
+<details class="sec" id="s-visiting-and-research-appointments">
+<summary><h2>Visiting and Research Appointments</h2></summary>
+<div class="sec-body">
 <h3>NASA Lewis (now Glenn) Research Center</h3>
 <p class="meta">Cleveland, Ohio</p>
 <ul>
   <li>NASA–ASEE Summer Faculty Fellow — Summers 1992, 1993</li>
   <li>NASA–JOVE Faculty Fellow — Summers 1993, 1994</li>
 </ul>
+</div>
+</details>
 
-<h2>Education</h2>
+<details class="sec" id="s-education">
+<summary><h2>Education</h2></summary>
+<div class="sec-body">
 <ul>
   <li><strong>Ph.D., Civil Engineering</strong> — Case Western Reserve University (1979–1982)</li>
   <li><strong>Graduate Studies, Structural Engineering</strong> — Asian Institute of Technology (1977–1979)</li>
   <li><strong>B.Tech., Civil Engineering</strong> — Indian Institute of Technology, Kanpur (1972–1977)</li>
 </ul>
+</div>
+</details>
 
-<h2>Awards</h2>
+<details class="sec" id="s-awards">
+<summary><h2>Awards</h2></summary>
+<div class="sec-body">
 <ul>
   <li>Distinguished Professor Award, Youngstown State University — 1986–87, 1994–95, 1999–2000, 2005–06</li>
 </ul>
+</div>
+</details>
 
-<h2>NSF Grants</h2>
+<details class="sec" id="s-nsf-grants">
+<summary><h2>NSF Grants</h2></summary>
+<div class="sec-body">
 <ul>
   <li>
     <strong>CCLI-EMD: Development of a Finite Element Method Learning Environment for Undergraduates</strong> — $74,999<br>
@@ -572,8 +227,12 @@ I have been actively engaged in advancing engineering education through the inte
     <strong>Developing an Instructional Opticaldisc Production Laboratory for Industrial and Civil Engineering</strong> — $11,255
   </li>
 </ul>
+</div>
+</details>
 
-<h2>Selected Publications</h2>
+<details class="sec" id="s-selected-publications">
+<summary><h2>Selected Publications</h2></summary>
+<div class="sec-body">
 <ol>
   <li>
     <strong>Life-Like Animated Pedagogical Agent Based E-Lecture Interface for Mechanical Engineering Education</strong><br>
@@ -608,8 +267,12 @@ I have been actively engaged in advancing engineering education through the inte
     </span>
   </li>
 </ol>
+</div>
+</details>
 
-<h2>NASA Technical Memoranda</h2>
+<details class="sec" id="s-nasa-technical-memoranda">
+<summary><h2>NASA Technical Memoranda</h2></summary>
+<div class="sec-body">
 <ol class="tm-list">
   <li>
     <strong><a href="https://ntrs.nasa.gov/citations/19930002215" target="_blank" rel="noopener">Application of artificial neural networks in nonlinear analysis of trusses</a></strong><br>
@@ -627,8 +290,12 @@ I have been actively engaged in advancing engineering education through the inte
     <span class="meta">NASA TM-105990, 1993.</span>
   </li>
 </ol>
+</div>
+</details>
 
-<h2>Social media presence</h2>
+<details class="sec" id="s-social-media-presence">
+<summary><h2>Social media presence</h2></summary>
+<div class="sec-body">
 <ul class="profiles">
   <li>
     <a href="https://x.com/jalam1001" target="_blank" rel="noopener">X profile</a>
@@ -642,8 +309,12 @@ I have been actively engaged in advancing engineering education through the inte
     <a href="https://youtube.com/@jalam1001" target="_blank" rel="noopener">YouTube</a>
   </li>
 </ul>
+</div>
+</details>
 
-<h2>Software developer presence</h2>
+<details class="sec" id="s-software-developer-presence">
+<summary><h2>Software developer presence</h2></summary>
+<div class="sec-body">
 <ul class="profiles">
   <li>
     <a href="https://github.com/Jalam1001" target="_blank" rel="noopener">GitHub profile</a>
@@ -657,8 +328,12 @@ I have been actively engaged in advancing engineering education through the inte
     <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Google Colab</a>
   </li>
 </ul>
+</div>
+</details>
 
-<h2>Teaching and archived work</h2>
+<details class="sec" id="s-teaching-and-archived-work">
+<summary><h2>Teaching and archived work</h2></summary>
+<div class="sec-body">
 <ul class="profiles archive-links">
   <li>
     <a href="https://web.archive.org/web/20041213031805/http://www.eng.ysu.edu/~jalam/" target="_blank" rel="noopener">Archived YSU faculty profile</a>
@@ -676,9 +351,13 @@ I have been actively engaged in advancing engineering education through the inte
     <span class="archive-url">https://web.archive.org/web/20041230094851/http://www.eng.ysu.edu/</span>
   </li>
 </ul>
+</div>
+</details>
 
 <p class="doc-links bottom">Detailed research bio: <a href="research-bio.html">HTML</a> · <a href="research-bio.pdf">PDF</a></p>
 <p class="doc-links source no-print">Source on GitHub: <a href="https://github.com/Jalam1001/bio" target="_blank" rel="noopener">github.com/Jalam1001/bio</a></p>
+
+<script src="site.js" defer></script>
 
 </body>
 </html>

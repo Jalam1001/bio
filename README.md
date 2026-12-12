@@ -25,6 +25,8 @@ I have been actively engaged in advancing engineering education through the inte
 
 ## Recent work
 
+- [Network Administrator](https://jalam1001.github.io/network-administrator/) — A native Android app that finds the devices on the network you are connected to, with their addresses, names and how each one answered; the product page has the APK download.
+- [Pocket Scientific Computer](https://jalam1001.github.io/pocket-scientific-computer/) — An offline scientific calculator for phones and tablets, with a C math engine compiled to WebAssembly, graphing, complex numbers, statistics and unit conversion, as an installable web app and Android app.
 - [Philosophy and Knowledge](https://jalam1001.github.io/philosophy-and-knowledge/) — Six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.
 - [Mechanical Vibrations](https://jalam1001.github.io/mechanical-vibrations/) — An interactive engineering textbook on mechanical vibrations, from physical systems and mathematical modeling to computational simulations.
 - [The Energy of Life](https://jalam1001.github.io/the-energy-of-life/) — A living monograph on how the human body produces and uses energy, and how that capacity relates to health and chronic disease.
