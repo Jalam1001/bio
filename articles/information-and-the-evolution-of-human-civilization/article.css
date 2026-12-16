@@ -1,0 +1,54 @@
+/* Publication pages for Information and the Evolution of Human Civilization (reuses ../../site.css) */
+body.pub { max-width: 820px; }
+body.pub h1 { font-size: 1.6rem; line-height: 1.25; }
+.pub-nav {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.3rem 1rem; margin: 0 0 1rem; font-size: 0.95rem;
+}
+.pub-nav a { font-weight: 600; text-decoration: none; padding: 0.35rem 0; display: inline-block; }
+.pub-nav a:hover, .pub-nav a:focus { text-decoration: underline; }
+.pub-nav a[aria-current="page"] { color: var(--muted); text-decoration: underline; text-underline-offset: 0.25em; }
+.pub-head { margin: 0.4rem 0 1rem; }
+.pub-head .byline { color: var(--muted); margin: 0.4rem 0 0; font-size: 1rem; }
+
+figure.poster { margin: 0 0 1.2rem; }
+figure.poster img { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; border-radius: 10px; border: 1px solid var(--card-border); }
+figure.poster figcaption { text-align: center; margin-top: 0.4rem; font-size: 0.9rem; }
+
+.abstract, .full-article, .references {
+  background: var(--card); border: 1px solid var(--card-border); border-radius: 14px;
+  box-shadow: var(--shadow); padding: 0.6rem 1rem 1rem;
+}
+.abstract p { margin: 0.8em 0; }
+.full-article { padding-top: 0.2rem; }
+.full-article h2 { font-size: 1.25rem; margin: 1.8rem 0 0.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
+.full-article h3 { font-size: 1.08rem; margin: 0.4rem 0 0.2rem; text-align: center; }
+.full-article p { margin: 0.8em 0; }
+.full-article figure { margin: 1.4rem auto; max-width: 560px; background: #ffffff; color: #222222; border: 1px solid var(--card-border); border-radius: 10px; padding: 0.8rem 0.6rem 0.6rem; }
+.full-article figure > p { text-align: center; margin: 0 0 0.4rem; color: #444444; }
+.full-article svg { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; color: #222222; }
+.full-article figcaption { font-size: 0.9rem; color: #555555; text-align: center; margin-top: 0.5rem; }
+.full-article hr { border: 0; border-top: 1px solid var(--border); margin: 1.6rem 0 0.8rem; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+.full-article table { border-collapse: collapse; width: 100%; font-size: 0.95rem; color: #222222; }
+.full-article td, .full-article th { padding: 0.45rem 0.5rem; border-bottom: 1px solid #cccccc; text-align: left; vertical-align: top; }
+.references h1 { font-size: 1.5rem; margin-top: 0.4rem; }
+.references h2 { font-size: 1.1rem; color: var(--muted); font-weight: 600; margin-top: 0.2rem; }
+.references ol { padding-left: 1.5rem; }
+.references li { margin-bottom: 1.1rem; }
+.references a { overflow-wrap: anywhere; }
+
+.pub-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.2rem 0; }
+.pub-btn {
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 48px; padding: 0.55rem 1rem; border-radius: 10px; font-weight: 600; text-decoration: none;
+  border: 1px solid var(--accent); color: var(--accent); background: var(--card); flex: 1 1 200px;
+}
+.pub-btn.primary { background: var(--accent); color: var(--card); }
+.pub-btn:hover, .pub-btn:focus { text-decoration: none; filter: brightness(1.05); }
+
+@media (min-width: 600px) {
+  body.pub h1 { font-size: 2rem; }
+  .abstract, .full-article, .references { padding: 0.8rem 1.6rem 1.3rem; }
+  .pub-btn { flex: 0 1 auto; }
+}
