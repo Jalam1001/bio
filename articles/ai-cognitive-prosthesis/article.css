@@ -235,3 +235,33 @@ img { max-width: 100%; }
   .full-article th { background: #eee !important; color: #000 !important; }
   a { color: #000; }
 }
+
+/* ---------- companion video ---------- */
+.video-card {
+  margin: 1.6rem 0 0; padding: 1.3rem 1.15rem 1.2rem;
+  background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid var(--earth);
+  border-radius: 14px; box-shadow: var(--shadow-soft);
+  scroll-margin-top: 1rem;
+}
+.video-card h2 {
+  font-family: var(--serif); font-weight: 600; font-size: 1.35rem; line-height: 1.3;
+  margin: 0 0 1rem; text-align: center; color: var(--forest); text-wrap: balance;
+}
+.video-frame {
+  position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  border-radius: 10px; background: #000; border: 1px solid var(--rule);
+}
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.video-card .video-desc { margin: 1rem 0 0.5rem; font-size: 1rem; line-height: 1.7; }
+.video-card .video-link {
+  margin: 0; font-family: var(--sans); font-size: 0.86rem; color: var(--muted); overflow-wrap: anywhere;
+}
+.video-card .video-link a { color: var(--forest-2); }
+@media (min-width: 600px) {
+  .video-card { padding: 1.6rem 2rem 1.5rem; }
+  .video-card h2 { font-size: 1.55rem; }
+}
+@media print {
+  .video-frame { display: none !important; }
+  .video-card { box-shadow: none; border-color: #ccc; background: #fff; break-inside: avoid; }
+}
