@@ -25,6 +25,12 @@ I have been actively engaged in advancing engineering education through the inte
 
 ## Recent work
 
+- [Virtual Light Panel](https://jalam1001.github.io/virtual-light-panel/) — A software-defined optical instrument that turns an ordinary phone, tablet, laptop or monitor into a programmable visible-light panel for health-related lighting research, wellness and scientific experiments.
+- [Local Second Brain](https://jalam1001.github.io/local-second-brain/) — A personal, offline search and question-answering app for Android that indexes the folders you choose on the device and, with an optional local language model, writes a short answer citing the exact files and passages it comes from.
+- [Human Vitality — Health, Healthy Aging and Human Performance](https://jalam1001.github.io/human-vitality-healthspan/) — An open, evidence-oriented, continuously expanding health knowledge system focused on mental performance, physical performance, healthy aging, vitality and healthspan.
+- [Intent to Silicon](https://jalam1001.github.io/intent-to-silicon/) — Complete computing environments written in assembly for specific boards and run in QEMU, exploring how far an AI engineering agent can go from a person's stated intent to software made for one piece of hardware.
+- [Asm Chat](https://jalam1001.github.io/llm-asm-android/) — A private, offline AI chat for the Galaxy S26, as an Android app and a browser web app, running a small Qwen3 model on the phone itself so chats never leave the phone.
+- [LaTeX Image Calculator](https://jalam1001.github.io/latex-image-calculator/) — A scientific, graphing and engineering calculator that takes a camera photo, an image or screenshot, plain English or LaTeX and computes the result entirely on the device, as an installable web app and Android app.
 - [Network Administrator](https://jalam1001.github.io/network-administrator/) — A native Android app that finds the devices on the network you are connected to, with their addresses, names and how each one answered; the product page has the APK download.
 - [Pocket Scientific Computer](https://jalam1001.github.io/pocket-scientific-computer/) — An offline scientific calculator for phones and tablets, with a C math engine compiled to WebAssembly, graphing, complex numbers, statistics and unit conversion, as an installable web app and Android app.
 - [Philosophy and Knowledge](https://jalam1001.github.io/philosophy-and-knowledge/) — Six connected essays on selfhood, language, revelation, mathematics, pattern, and consciousness, with a thinker index.
