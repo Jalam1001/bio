@@ -585,3 +585,62 @@ body:not(.pub) .has-thumb { gap: 1rem; }
   /* printed link URLs on their own line so they never collide with wrapped titles */
   body:not(.pub) .work-card h3 a[href]::after { display: block; margin-top: 0.1rem; }
 }
+
+/* ==========================================================================
+   "Show more" dropdowns: top 3 items visible, the rest tucked in <details class="more-items">
+   ========================================================================== */
+body:not(.pub) details.more-items { margin: 0.9rem 0 0.2rem; }
+body:not(.pub) .work-grid > details.more-items { grid-column: 1 / -1; margin-top: 0.2rem; }
+body:not(.pub) details.more-items > summary.more-summary {
+  list-style: none;
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  width: fit-content; max-width: 100%; margin: 0 auto;
+  min-height: 46px; padding: 0.55rem 1.3rem;
+  font-family: var(--sans); font-size: 0.98rem; font-weight: 600;
+  color: var(--navy);
+  background: var(--card);
+  border: 1.5px solid var(--gold); border-radius: 999px;
+  box-shadow: var(--shadow);
+  cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+body:not(.pub) details.more-items > summary.more-summary::-webkit-details-marker { display: none; }
+body:not(.pub) details.more-items > summary.more-summary::marker { content: ""; }
+body:not(.pub) details.more-items > summary.more-summary::after {
+  content: ""; flex: 0 0 auto;
+  width: 0.5rem; height: 0.5rem;
+  border-right: 2.5px solid var(--gold); border-bottom: 2.5px solid var(--gold);
+  transform: rotate(45deg); margin-top: -0.25rem;
+  transition: transform 0.18s ease, margin 0.18s ease;
+}
+body:not(.pub) details.more-items[open] > summary.more-summary::after { transform: rotate(-135deg); margin-top: 0.2rem; }
+body:not(.pub) details.more-items > summary.more-summary:hover { background: var(--accent-soft); box-shadow: var(--shadow-hover); }
+body:not(.pub) details.more-items > summary.more-summary:active { transform: scale(0.98); }
+body:not(.pub) details.more-items > summary.more-summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+body:not(.pub) details.more-items .when-open { display: none; }
+body:not(.pub) details.more-items[open] .when-open { display: inline; }
+body:not(.pub) details.more-items[open] .when-closed { display: none; }
+body:not(.pub) details.more-items[open] > summary.more-summary { background: var(--accent-soft); }
+body:not(.pub) details.more-items > .more-grid { margin-top: 0.8rem; }
+body:not(.pub) details.more-items > article.article-entry:first-of-type,
+body:not(.pub) details.more-items > .entry:first-of-type { margin-top: 0.8rem; }
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.pub) details.more-items[open] > :not(summary) { animation: more-reveal 0.22s ease-out; }
+}
+@keyframes more-reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (max-width: 480px) {
+  body:not(.pub) details.more-items > summary.more-summary { width: 100%; font-size: 0.95rem; }
+}
+@media print {
+  /* print shows every item; the toggle labels themselves are not printed */
+  details.more-items > summary.more-summary, details.more-items > summary { display: none !important; }
+  details.more-items { margin: 0 !important; }
+  /* the reveal animation must never leave tucked items invisible in print/PDF */
+  details.more-items, details.more-items > * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  /* keep the tucked items in their original print layout (overrides 'details > *:not(summary) { display: block }') */
+  /* index.html project grid: dissolve the dropdown wrappers so all 18 cards flow in one continuous 2-column grid */
+  details.more-items.more-projects, details.more-items.more-projects::details-content,
+  details.more-items > .more-grid, details.more-items > .more-grid::details-content { display: contents !important; }
+  details.more-items > article.article-entry:first-of-type, details.more-items > .entry:first-of-type { margin-top: 0 !important; }
+  details.more-items > .has-thumb { display: flex !important; }
+}
