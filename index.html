@@ -26,8 +26,8 @@
   <meta name="twitter:image" content="https://jalam1001.github.io/bio/og-image.png" />
   <meta name="twitter:image:alt" content="Javed Alam, Professor Emeritus, Civil and Environmental Engineering, Youngstown State University" />
 
-  <meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#11161b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#142438" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#142438" media="(prefers-color-scheme: dark)" />
 
   <script type="application/ld+json">
   {
@@ -51,6 +51,10 @@
   </script>
 
   <link rel="stylesheet" href="site.css" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Javed Alam" />
 </head>
 <body>
 <header class="site-header">
@@ -64,7 +68,10 @@
       </p>
     </div>
   </div>
+  <div class="hero-actions">
   <a class="cv-button" href="cv.pdf">Download CV (PDF)</a>
+  <button type="button" class="install-btn no-print" data-install hidden>Install App</button>
+  </div>
 </header>
 
 <p class="doc-links">Detailed research bio: <a href="research-bio.html">HTML</a> · <a href="research-bio.pdf">PDF</a></p>
@@ -84,7 +91,7 @@ I have been actively engaged in advancing engineering education through the inte
   <button type="button" data-expand="all">Expand all</button>
   <button type="button" data-expand="none">Collapse all</button>
 </div>
-<details class="sec" id="s-recent-work">
+<details class="sec" id="s-recent-work" open>
 <summary><h2>Recent work</h2></summary>
 <div class="sec-body">
 <div class="work-grid">
@@ -165,7 +172,7 @@ I have been actively engaged in advancing engineering education through the inte
 </div>
 </details>
 
-<details class="sec" id="s-articles">
+<details class="sec" id="s-articles" open>
 <summary><h2>Articles</h2></summary>
 <div class="sec-body">
 <article class="article-entry has-thumb">

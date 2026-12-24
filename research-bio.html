@@ -23,11 +23,15 @@
   <meta name="twitter:description" content="Academic biography and reconstructed research bibliography, 1983–2012, of Javed Alam, Professor Emeritus of Civil and Environmental Engineering at Youngstown State University." />
   <meta name="twitter:image" content="https://jalam1001.github.io/bio/og-image.png" />
 
-  <meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#11161b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#142438" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#142438" media="(prefers-color-scheme: dark)" />
 
   <link rel="stylesheet" href="site.css" />
   <style media="print">@page { size: letter; margin: 0.7in 0.7in 0.85in; }</style>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Javed Alam" />
 </head>
 <body class="long">
 <nav class="doc-nav no-print" aria-label="Document links">
@@ -35,6 +39,7 @@
   <span>
     <a href="articles/beyond-the-computing-pyramid/">Articles</a>
     · <a href="research-bio.pdf">Download PDF</a>
+    <button type="button" class="install-btn no-print" data-install hidden>Install App</button>
   </span>
 </nav>
 
@@ -53,7 +58,7 @@
   <button type="button" data-expand="all">Expand all</button>
   <button type="button" data-expand="none">Collapse all</button>
 </div>
-<details class="sec" id="s-articles">
+<details class="sec" id="s-articles" open>
 <summary><h2>Articles</h2></summary>
 <div class="sec-body">
 <div class="entry has-thumb">
@@ -121,7 +126,7 @@
 </div>
 </details>
 
-<details class="sec" id="s-recent-work">
+<details class="sec" id="s-recent-work" open>
 <summary><h2>Recent work</h2></summary>
 <div class="sec-body">
 <div class="entry">

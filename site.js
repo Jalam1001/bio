@@ -25,3 +25,47 @@
   window.addEventListener("hashchange", reveal);
   reveal();
 })();
+
+/* Progressive Web App: service worker registration, update checks and the discreet Install App button. */
+(function () {
+  var script = document.querySelector('script[src$="site.js"]');
+  var base = script ? script.src.replace(/site\.js.*$/, "") : "./" ;
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register(base + "sw.js", { scope: base, updateViaCache: "none" }).then(function (reg) {
+        reg.update().catch(function () {});
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState === "visible") reg.update().catch(function () {});
+        });
+      }).catch(function () {});
+    });
+    // When an updated worker takes control, do not reload the page under the reader;
+    // the new version is used from the next navigation.
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      document.documentElement.setAttribute("data-sw-updated", "true");
+    });
+  }
+
+  var buttons = document.querySelectorAll("[data-install]");
+  if (!buttons.length) return;
+  var deferredPrompt = null;
+  var standalone = (window.matchMedia && (window.matchMedia("(display-mode: standalone)").matches || window.matchMedia("(display-mode: fullscreen)").matches || window.matchMedia("(display-mode: minimal-ui)").matches)) || navigator.standalone === true;
+  function show(on) { buttons.forEach(function (b) { b.hidden = !on; }); }
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (!standalone) show(true);
+  });
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (!deferredPrompt) return;
+      var p = deferredPrompt;
+      deferredPrompt = null;
+      show(false);
+      p.prompt();
+      if (p.userChoice && p.userChoice.then) p.userChoice.then(function () {}, function () {});
+    });
+  });
+  window.addEventListener("appinstalled", function () { deferredPrompt = null; show(false); });
+})();
