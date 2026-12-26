@@ -26,6 +26,7 @@ I have been actively engaged in advancing engineering education through the inte
 ## Recent work
 
 - [Virtual Light Panel](https://jalam1001.github.io/virtual-light-panel/) — A software-defined optical instrument that turns an ordinary phone, tablet, laptop or monitor into a programmable visible-light panel for health-related lighting research, wellness and scientific experiments.
+- [Virtual Sound Laboratory](https://jalam1001.github.io/virtual-sound-lab/) — An open, browser-based scientific laboratory on sound, human physiology, health and vitality, with a hearing-range assessment and a dual-frequency monaural and binaural beat experiment built on Web Audio.
 - [Local Second Brain](https://jalam1001.github.io/local-second-brain/) — A personal, offline search and question-answering app for Android that indexes the folders you choose on the device and, with an optional local language model, writes a short answer citing the exact files and passages it comes from.
 - [Human Vitality — Health, Healthy Aging and Human Performance](https://jalam1001.github.io/human-vitality-healthspan/) — An open, evidence-oriented, continuously expanding health knowledge system focused on mental performance, physical performance, healthy aging, vitality and healthspan.
 - [Intent to Silicon](https://jalam1001.github.io/intent-to-silicon/) — Complete computing environments written in assembly for specific boards and run in QEMU, exploring how far an AI engineering agent can go from a person's stated intent to software made for one piece of hardware.
