@@ -1,7 +1,7 @@
 /* Service worker for Javed Alam's bio site (GitHub Pages subpath /bio/).
    HTML: network-first (fresh content online, cached copy offline).
    Same-origin static assets: stale-while-revalidate. */
-const APP_VERSION = '1.0.6';
+const APP_VERSION = '1.0.7';
 const CACHE_NAME = 'javed-alam-bio-v' + APP_VERSION;
 
 const PRECACHE = [
@@ -9,6 +9,7 @@ const PRECACHE = [
   './index.html',
   './research-bio.html',
   './site.css',
+  './clean.css',
   './site.js',
   './manifest.webmanifest',
   './ja.svg',

@@ -644,3 +644,16 @@ body:not(.pub) details.more-items > .entry:first-of-type { margin-top: 0.8rem; }
   details.more-items > article.article-entry:first-of-type, details.more-items > .entry:first-of-type { margin-top: 0 !important; }
   details.more-items > .has-thumb { display: flex !important; }
 }
+
+/* Print: reveal the individual description dropdowns and hide their controls. */
+@media print {
+  details.desc > summary.desc-summary { display:none !important; }
+  details.desc, details.desc::details-content, details.desc > .desc-body,
+  .entry-foot, .entry-links { display:block !important; content-visibility:visible !important; height:auto !important; margin:0; padding:0; }
+  .work-card .desc-body p { margin:0; }
+  .intro-details > summary { display:block; list-style:none; cursor:default; }
+  .intro-details, .intro-details::details-content { content-visibility:visible !important; height:auto !important; }
+  .intro-details::details-content { display:block !important; }
+  .hero-tagline { margin:0.35em 0 0; }
+  .site-header > .doc-links { margin:0.35em 0 0; }
+}
