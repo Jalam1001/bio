@@ -3,11 +3,23 @@
   var all = function () { return document.querySelectorAll("details"); };
   var tools = document.querySelectorAll(".toolbar");
   tools.forEach(function (t) { t.hidden = false; });
-  document.querySelectorAll("[data-expand]").forEach(function (b) {
+  document.querySelectorAll("[data-expand-toggle]").forEach(function (b) {
+    var expanded = function () {
+      var items = Array.prototype.slice.call(all());
+      return items.length > 0 && items.every(function (d) { return d.open; });
+    };
+    var sync = function () {
+      var open = expanded();
+      b.textContent = open ? "Collapse all" : "Expand all";
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+    };
     b.addEventListener("click", function () {
-      var open = b.getAttribute("data-expand") === "all";
+      var open = !expanded();
       all().forEach(function (d) { d.open = open; });
+      sync();
     });
+    document.addEventListener("toggle", sync, true);
+    sync();
   });
   var was = [];
   window.addEventListener("beforeprint", function () {

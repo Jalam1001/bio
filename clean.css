@@ -2776,3 +2776,60 @@ html body.clean.clean.clean.clean details[id^="s-"]:not(#s-articles):not(#s-rece
  html body.clean.clean.clean.clean #s-articles .has-thumb { row-gap:0; }
  html body.clean.clean.clean.clean #s-articles .has-thumb .article-text > .entry-foot { margin-top:.375rem; }
 }
+
+/* Single discreet expand/collapse control */
+html body.clean.clean.clean.clean .toolbar {
+ display:flex;
+ justify-content:flex-end;
+ align-items:center;
+ flex-wrap:nowrap;
+ gap:0;
+ margin:0;
+ padding:0 .25rem;
+ min-height:0;
+}
+html body.clean.clean.clean.clean .toolbar[hidden] { display:none; }
+html body.clean.clean.clean.clean .toolbar button,
+html body.clean.clean.clean.clean .toolbar button:last-of-type,
+html body.clean.clean.clean.clean .toolbar button:hover,
+html body.clean.clean.clean.clean .toolbar button:focus {
+ display:inline-flex;
+ align-items:center;
+ justify-content:flex-end;
+ gap:.4rem;
+ min-height:36px;
+ margin:0;
+ padding:0 .25rem;
+ border:0;
+ border-radius:3px;
+ background:transparent;
+ box-shadow:none;
+ color:var(--muted);
+ font-family:var(--sans);
+ font-size:.75rem;
+ font-weight:400;
+ line-height:1.2;
+ text-decoration:none;
+ cursor:pointer;
+}
+html body.clean.clean.clean.clean .toolbar button:hover { color:var(--accent); text-decoration:underline; text-underline-offset:.2em; }
+html body.clean.clean.clean.clean .toolbar button:focus-visible {
+ outline:2px solid var(--accent);
+ outline-offset:1px;
+}
+html body.clean.clean.clean.clean .toolbar button::after {
+ content:"";
+ display:inline-block;
+ flex:0 0 auto;
+ width:.32rem;
+ height:.32rem;
+ margin-top:-.15rem;
+ border-right:1.2px solid currentColor;
+ border-bottom:1.2px solid currentColor;
+ transform:rotate(45deg);
+ transition:transform .2s ease;
+}
+html body.clean.clean.clean.clean .toolbar button[aria-expanded="true"]::after {
+ margin-top:.15rem;
+ transform:rotate(-135deg);
+}
