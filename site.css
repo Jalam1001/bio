@@ -657,3 +657,11 @@ body:not(.pub) details.more-items > .entry:first-of-type { margin-top: 0.8rem; }
   .hero-tagline { margin:0.35em 0 0; }
   .site-header > .doc-links { margin:0.35em 0 0; }
 }
+
+/* Print: keep the biography header stacked and full width. */
+@media print {
+  body.clean .site-header { display:block !important; }
+  body.clean .site-header > .identity { display:flex; align-items:center; }
+  body.clean .site-header .monogram { flex:0 0 48px; }
+  body.clean .site-header > .hero-actions { display:none !important; }
+}
