@@ -2845,5 +2845,5 @@ html body.clean.clean.clean.clean .toolbar button[aria-expanded="true"]::after {
 
 /* Preserve the full landscape poster in its article card. */
 html body.clean.clean.clean.clean #s-articles .landscape-poster .article-thumb img {
- height:auto; object-fit:contain;
+ height:auto; aspect-ratio:3/2; object-fit:contain;
 }
