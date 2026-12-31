@@ -2833,3 +2833,12 @@ html body.clean.clean.clean.clean .toolbar button[aria-expanded="true"]::after {
  margin-top:.15rem;
  transform:rotate(-135deg);
 }
+
+/* Article cards with a separate subtitle: keep the subtitle beneath the title. */
+@media (max-width:699px) {
+ html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-thumb { grid-row:1 / span 3; }
+ html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > h3 { grid-row:1; }
+ html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > p.short-summary { grid-row:2; }
+ html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > p.entry-date { grid-row:3; }
+ html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > .entry-foot { grid-row:4; }
+}
