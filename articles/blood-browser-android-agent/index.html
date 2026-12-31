@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>A Browser Agent in My Pocket: From a newly released 26 MB browser to an on-device AI research agent on an older Android phone | Javed Alam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A December 2026 proof of concept connecting a 1.5B local language model, Python orchestration and Blood Browser&#x27;s MCP server on an older Android phone; documents benchmark results, a repaired validation failure, and all seven integration checks.">
+<meta name="author" content="Javed Alam">
+<link rel="canonical" href="https://jalam1001.github.io/bio/articles/blood-browser-android-agent/">
+<link rel="icon" href="../../ja.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Browser Agent in My Pocket: From a newly released 26 MB browser to an on-device AI research agent on an older Android phone">
+<meta property="og:description" content="A December 2026 proof of concept connecting a 1.5B local language model, Python orchestration and Blood Browser&#x27;s MCP server on an older Android phone; documents benchmark results, a repaired validation failure, and all seven integration checks.">
+<meta property="og:url" content="https://jalam1001.github.io/bio/articles/blood-browser-android-agent/">
+<meta property="og:image" content="https://jalam1001.github.io/bio/articles/blood-browser-android-agent/poster.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:alt" content="OnePlus 8 Pro running local AI and Blood Browser; Qwen2.5 1.5B scores 7/8 in model benchmark and passes 7/7 integration checks.">
+<meta property="og:site_name" content="Javed Alam">
+<meta property="article:author" content="Javed Alam">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:tag" content="Android">
+<meta property="article:tag" content="OnePlus 8 Pro">
+<meta property="article:tag" content="Blood">
+<meta property="article:tag" content="Blood Browser">
+<meta property="article:tag" content="Termux">
+<meta property="article:tag" content="PRoot">
+<meta property="article:tag" content="Debian">
+<meta property="article:tag" content="llama.cpp">
+<meta property="article:tag" content="Qwen">
+<meta property="article:tag" content="GGUF">
+<meta property="article:tag" content="MCP">
+<meta property="article:tag" content="local inference">
+<meta property="article:tag" content="browser agents">
+<meta property="article:tag" content="Python">
+<meta property="article:tag" content="edge AI">
+<meta name="keywords" content="Android, OnePlus 8 Pro, Blood, Blood Browser, Termux, PRoot, Debian, llama.cpp, Qwen, GGUF, MCP, local inference, browser agents, Python, edge AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Browser Agent in My Pocket: From a newly released 26 MB browser to an on-device AI research agent on an older Android phone">
+<meta name="twitter:description" content="A December 2026 proof of concept connecting a 1.5B local language model, Python orchestration and Blood Browser&#x27;s MCP server on an older Android phone; documents benchmark results, a repaired validation failure, and all seven integration checks.">
+<meta name="twitter:image" content="https://jalam1001.github.io/bio/articles/blood-browser-android-agent/poster.jpg">
+<meta name="twitter:image:alt" content="OnePlus 8 Pro running local AI and Blood Browser; Qwen2.5 1.5B scores 7/8 in model benchmark and passes 7/7 integration checks.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "A Browser Agent in My Pocket: From a newly released 26 MB browser to an on-device AI research agent on an older Android phone", "description": "A December 2026 proof of concept connecting a 1.5B local language model, Python orchestration and Blood Browser's MCP server on an older Android phone; documents benchmark results, a repaired validation failure, and all seven integration checks.", "image": "https://jalam1001.github.io/bio/articles/blood-browser-android-agent/poster.jpg", "author": {"@type": "Person", "name": "Javed Alam", "url": "https://jalam1001.github.io/bio/"}, "url": "https://jalam1001.github.io/bio/articles/blood-browser-android-agent/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jalam1001.github.io/bio/articles/blood-browser-android-agent/"}, "keywords": ["Android", "OnePlus 8 Pro", "Blood", "Blood Browser", "Termux", "PRoot", "Debian", "llama.cpp", "Qwen", "GGUF", "MCP", "local inference", "browser agents", "Python", "edge AI"], "headline": "A Browser Agent in My Pocket", "alternativeHeadline": "From a newly released 26 MB browser to an on-device AI research agent on an older Android phone", "datePublished": "2026-12-31"}</script>
+<style>
+:root{color-scheme:light dark;--bg:#f5f4ef;--paper:#fffefa;--text:#182631;--muted:#516273;--line:#d7dee1;--accent:#076d67;--code:#152631;--light:#f2f8f5}
+@media(prefers-color-scheme:dark){:root{--bg:#10191f;--paper:#17232c;--text:#e9f2f2;--muted:#b1bec4;--line:#39505a;--accent:#74dfc0;--code:#0c141a;--light:#20343a}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--text);margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.75}
+main{max-width:920px;margin:auto;background:var(--paper);padding:clamp(22px,5vw,64px);min-height:100vh}
+header{border-top:6px solid var(--accent);padding-top:28px;margin-bottom:32px} .eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800}h1,h2,h3{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(2rem,6vw,3.75rem);margin:.4em 0 .25em}h2{font-size:clamp(1.35rem,4vw,2rem);margin:2.1em 0 .65em;border-bottom:1px solid var(--line);padding-bottom:.45em}h3{font-size:1.15rem;margin:1.4em 0 .6em}p{margin:.85em 0 1.2em}.dek{font-size:1.2rem;color:var(--muted);max-width:48rem}.meta{font-size:.87rem;color:var(--muted)}a{color:var(--accent);overflow-wrap:anywhere;text-underline-offset:.2em}nav{display:flex;flex-wrap:wrap;gap:12px;padding:14px 0;border-block:1px solid var(--line)}nav a{font-weight:650}figure{margin:1.3em 0}figure img{width:100%;height:auto;display:block;border-radius:12px}figcaption,.small{font-size:.87rem;color:var(--muted)}.callout{background:var(--light);border-left:4px solid var(--accent);padding:4px 20px;margin:25px 0;border-radius:0 8px 8px 0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:25px 0}.stat{border:1px solid var(--line);border-radius:12px;padding:15px}.stat strong{font-size:1.8rem;color:var(--accent);display:block;line-height:1.2}.stat span{font-size:.9rem;color:var(--muted)}.scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--light)}pre{background:var(--code);color:#e9f7f6;overflow:auto;padding:17px;border-radius:9px;font-size:.82rem;line-height:1.55;tab-size:4}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}pre code{overflow-wrap:normal}details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:14px 0}summary{cursor:pointer;font-weight:650;padding:6px 0}li{margin:.45rem 0}.flow{display:grid;gap:7px;margin:24px 0}.flow div{padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--light);text-align:center}.flow .arrow{padding:0;background:none;border:none;color:var(--accent);font-weight:bold}footer{border-top:1px solid var(--line);padding-top:18px;margin-top:45px;color:var(--muted);font-size:.88rem}.refs li{margin-bottom:1.3em}
+@media print{body{background:white;color:black}main{max-width:none;padding:0}nav{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere}details{break-inside:avoid}}
+
+/* Bio site integration */
+main{overflow-wrap:break-word}
+a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #d59321;outline-offset:3px}
+figure.poster { margin: 0 auto 1.6rem; max-width: 100%; }
+figure.poster a { display: block; }
+figure.poster img {
+ display:block;width:100%;height:auto;
+ padding:.45rem;background:#fff;
+ border:1px solid var(--line);border-radius:12px;
+ box-shadow:0 1px 2px rgba(56,27,69,.05),0 12px 30px -16px rgba(56,27,69,.28);
+}
+header+.poster{margin-top:0}
+.poster figcaption{text-align:center;margin:.7rem auto 0;max-width:34rem;font-size:.84rem;line-height:1.5;font-style:italic;color:var(--muted)}
+nav{margin:0 0 1.4rem;gap:.5rem}
+nav a,.backlinks a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .75rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);text-decoration:none;line-height:1.3}
+.backlinks{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+pre,td,th{overflow-wrap:normal}
+@media(max-width:420px){main{padding:16px 14px 32px}}
+@media(prefers-color-scheme:dark){figure.poster img{box-shadow:none}}
+@media print{.backlinks{display:none}}
+</style></head><body><main><nav aria-label="Article navigation"><a href="./">Summary</a><a href="article.html">Full article</a><a href="references.html">References</a><a href="poster.png">Poster</a><a class="back" href="../../#s-articles">← Back to Articles</a><a href="../../">Main bio</a></nav><header><div class="eyebrow">AIoT research journal · Experimental note</div><h1>A Browser Agent in My Pocket</h1><p class="dek">From a newly released 26 MB browser to an on-device AI research agent on an older Android phone</p><p class="meta">Javed Alam · December 31, 2026</p></header>
+<figure class="poster">
+<a href="poster.png" rel="noopener" target="_blank"><img src="poster.jpg" width="1600" height="1280" fetchpriority="high" alt="OnePlus 8 Pro agent architecture and measured benchmark results"></a>
+<figcaption>One older Android phone, an integrated local agent, and the measured results of the December 31 experiment.</figcaption>
+</figure>
+<h2>Why I tried this</h2>
+<p>For years, we have treated the phone as a client of computational systems that live somewhere else. My AIoT research asks a different question: how much of that intelligence can we move onto the device itself? Today I tested whether an older Android smartphone could run not merely a language model, but an agent that chooses a browser operation, visits a live webpage, retrieves information and answers a question without calling a cloud AI model.</p>
+<p>The immediate opportunity was Blood Browser, a new lightweight headless browser from Context.dev, publicly introduced on December 27. Its developers built it from scratch in Blood, a native systems language whose first public pre-alpha release appeared only on December 22. The browser's reported single-file size of 26 MB and speed-oriented design made it a particularly interesting candidate for constrained devices. These are developer-reported characteristics, not measurements of the phone in this experiment.</p>
+<h2>What I built</h2>
+<p>On my OnePlus 8 Pro, I combined Termux, a Debian userspace under PRoot, an existing CPU-based llama.cpp runtime, the Qwen2.5-1.5B-Instruct model, and Blood Browser's own Model Context Protocol (MCP) server. A small Python orchestration program linked the language model and browser, validated the model's navigation request, extracted page text, and sent the information back to the model.</p>
+<div class="stats"><div class="stat"><strong>1.5B</strong><span>winning local model</span></div><div class="stat"><strong>7/8</strong><span>model benchmark</span></div><div class="stat"><strong>7/7</strong><span>integration checks</span></div><div class="stat"><strong>32.93 s</strong><span>three LLM calls, not total wall time</span></div></div>
+<h2>What the experiments revealed</h2>
+<p>I first ran eight small tests of tool selection and information handling. Of the four models attempted, the 1.5-billion-parameter Qwen2.5 achieved seven correct outputs, whereas the 4-billion-parameter Qwen3.5 achieved four and took much longer. Liquid AI's LFM2-1.2B generated text more rapidly but scored three; the Qwen3.5-0.8B file failed to load. These were observations under one local test configuration, not a universal ranking. The larger Qwen model returned four blank answers, and the smaller Qwen model failed the prompt-injection test.</p>
+<p>The first integrated run really did navigate and retrieve content, but my validation expected a heading that was not present in the returned text. After correcting that mistake, the complete read-only workflow passed all seven checks. The model selected the correct browser action, obtained the webpage, accurately explained its purpose and answered UNKNOWN when an unsupported question was asked.</p>
+<div class="callout"><p><strong>The central finding:</strong> intelligently combining specialized components can be more valuable than increasing language-model size. Browser execution, deterministic validation and orchestration belong alongside inference, not inside the model.</p></div>
+<p>This is a functional proof of concept rather than a production-ready browser agent. Arbitrary websites, multi-step research, safety against malicious webpage instructions, power use and repeatability remain to be investigated. Nevertheless, this experiment provides a concrete foundation for a new class of practical personal agents on devices people already own.</p>
+<p><a href="article.html"><strong>Read the full technical article, implementation and experimental record.</strong></a></p>
+<nav class="backlinks" aria-label="Biography navigation"><a class="back" href="../../#s-articles">← Back to Articles</a><a href="../../">Main bio</a></nav><footer>Part of the author's continuing investigation of on-device intelligence, computational systems and open knowledge. Companion material: <a href="./">summary</a> · <a href="article.html">article</a> · <a href="references.html">source notes</a>.</footer></main><script src="../../site.js" defer></script>
+</body></html>

@@ -2847,3 +2847,7 @@ html body.clean.clean.clean.clean .toolbar button[aria-expanded="true"]::after {
 html body.clean.clean.clean.clean #s-articles .landscape-poster .article-thumb img {
  height:auto; aspect-ratio:3/2; object-fit:contain;
 }
+
+html body.clean.clean.clean.clean #s-articles .landscape-poster.blood-poster .article-thumb img {
+ aspect-ratio:5/4;
+}
