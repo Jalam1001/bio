@@ -2842,3 +2842,8 @@ html body.clean.clean.clean.clean .toolbar button[aria-expanded="true"]::after {
  html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > p.entry-date { grid-row:3; }
  html body.clean.clean.clean.clean #s-articles .has-thumb.has-subtitle .article-text > .entry-foot { grid-row:4; }
 }
+
+/* Preserve the full landscape poster in its article card. */
+html body.clean.clean.clean.clean #s-articles .landscape-poster .article-thumb img {
+ height:auto; object-fit:contain;
+}
