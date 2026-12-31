@@ -34,14 +34,25 @@ a:focus-visible{outline:3px solid #d59321;outline-offset:3px}
 .article-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--accent);font-size:.92rem;font-weight:650;line-height:1.3;text-decoration:none;text-align:center}
 .article-nav a.primary{background:#142d3a;border-color:#142d3a;color:#fff}
 .article-nav a[aria-current=page]{background:var(--soft);border-color:var(--accent)}
-.landing-poster{margin:0 0 1.75rem;width:100%}
-.landing-poster img{display:block;width:100%;height:auto;border-radius:10px}
+figure.poster { margin: 0 auto 1.6rem; max-width: 100%; }
+figure.poster a { display: block; }
+figure.poster img {
+  display: block; width: 100%; height: auto;
+  padding: 0.45rem; background: #fff;
+  border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(56, 27, 69, 0.05), 0 12px 30px -16px rgba(56, 27, 69, 0.28);
+}
+@media (prefers-color-scheme: dark) { figure.poster img { box-shadow: none; } }
+@media print { figure.poster { box-shadow: none; } figure.poster img { box-shadow: none; } }
 main{overflow-wrap:break-word}
 @media(max-width:420px){main{padding:16px 14px 28px}.article-nav a{flex:1 1 auto;padding:.5rem .65rem}}
 @media(prefers-color-scheme:dark){.article-nav a.primary{background:#7cd9c6;border-color:#7cd9c6;color:#0f1820}}
 .layer:nth-child(2n):not(.green){background:#476f98}
 @media print{.article-nav{display:none}}
-</style></head><body><main><header><h1>Beyond the Computing Pyramid</h1><h2>From Human Intent to Intelligence Everywhere</h2><p class="byline"><b>Javed Alam</b><br>December 31, 2026</p></header><nav class="article-nav" aria-label="Article navigation"><a href="./">← Back to abstract</a><a href="references.html">References</a><a class="back" href="../../#s-articles">← Back to Articles</a></nav>
+</style></head><body><main><nav class="article-nav" aria-label="Article navigation"><a href="./">← Back to abstract</a><a href="references.html">References</a><a class="back" href="../../#s-articles">← Back to Articles</a></nav><header><h1>Beyond the Computing Pyramid</h1><h2>From Human Intent to Intelligence Everywhere</h2><p class="byline"><b>Javed Alam</b><br>December 31, 2026</p></header>
+<figure class="poster">
+<a href="poster.png" rel="noopener" target="_blank"><img alt="Editorial illustration for Beyond the Computing Pyramid: From Human Intent to Intelligence Everywhere, by Javed Alam. A glowing glass pyramid rises from a microchip and connects through turquoise lines to circuit boards, a smartphone, a weather sensor, a security camera, and a small wheeled robot." height="1024" src="poster.jpg" width="1536" fetchpriority="high" /></a>
+</figure>
 <h2>1. Revisiting the computing pyramid</h2>
 <p class="essay-paragraph">The history of computing has been characterized by two seemingly contradictory developments: an extraordinary increase in computational power and an equally extraordinary increase in software complexity. As hardware became more powerful, software engineers introduced successive layers of abstraction to improve human productivity, portability and ease of application development.</p>
 <p class="essay-paragraph">I have personally witnessed much of this evolution, beginning with FORTRAN during my engineering education at the Indian Institute of Technology Kanpur in the 1970s. From mainframe computers to personal computers, mobile devices and now artificial intelligence, each generation of computing has fundamentally changed our relationship with technology.</p>

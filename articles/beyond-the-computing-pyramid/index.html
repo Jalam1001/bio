@@ -34,14 +34,25 @@ a:focus-visible{outline:3px solid #d59321;outline-offset:3px}
 .article-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--accent);font-size:.92rem;font-weight:650;line-height:1.3;text-decoration:none;text-align:center}
 .article-nav a.primary{background:#142d3a;border-color:#142d3a;color:#fff}
 .article-nav a[aria-current=page]{background:var(--soft);border-color:var(--accent)}
-.landing-poster{margin:0 0 1.75rem;width:100%}
-.landing-poster img{display:block;width:100%;height:auto;border-radius:10px}
+figure.poster { margin: 0 auto 1.6rem; max-width: 100%; }
+figure.poster a { display: block; }
+figure.poster img {
+  display: block; width: 100%; height: auto;
+  padding: 0.45rem; background: #fff;
+  border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(56, 27, 69, 0.05), 0 12px 30px -16px rgba(56, 27, 69, 0.28);
+}
+@media (prefers-color-scheme: dark) { figure.poster img { box-shadow: none; } }
+@media print { figure.poster { box-shadow: none; } figure.poster img { box-shadow: none; } }
 main{overflow-wrap:break-word}
 @media(max-width:420px){main{padding:16px 14px 28px}.article-nav a{flex:1 1 auto;padding:.5rem .65rem}}
 @media(prefers-color-scheme:dark){.article-nav a.primary{background:#7cd9c6;border-color:#7cd9c6;color:#0f1820}}
 .layer:nth-child(2n):not(.green){background:#476f98}
 @media print{.article-nav{display:none}}
-</style></head><body><main><figure class="landing-poster" id="visual-summary"><img src="poster.jpg" width="1536" height="1024" alt="Editorial illustration for Beyond the Computing Pyramid: From Human Intent to Intelligence Everywhere, by Javed Alam. A glowing glass pyramid rises from a microchip and connects through turquoise lines to circuit boards, a smartphone, a weather sensor, a security camera, and a small wheeled robot." fetchpriority="high"></figure><header><h1>Beyond the Computing Pyramid</h1><h2>From Human Intent to Intelligence Everywhere — Abstract</h2><p class="byline"><b>Javed Alam</b><br>December 31, 2026</p></header><nav class="article-nav" aria-label="Article navigation"><a class="primary" href="article.html">Read the complete article</a><a id="references" href="references.html">References</a><a class="back" href="../../#s-articles">← Back to Articles</a></nav>
+</style></head><body><main><nav class="article-nav" aria-label="Article navigation"><a class="primary" href="article.html">Read the complete article</a><a id="references" href="references.html">References</a><a class="back" href="../../#s-articles">← Back to Articles</a></nav><header><h1>Beyond the Computing Pyramid</h1><h2>From Human Intent to Intelligence Everywhere — Abstract</h2><p class="byline"><b>Javed Alam</b><br>December 31, 2026</p></header>
+<figure class="poster" id="visual-summary">
+<a href="poster.png" rel="noopener" target="_blank"><img alt="Editorial illustration for Beyond the Computing Pyramid: From Human Intent to Intelligence Everywhere, by Javed Alam. A glowing glass pyramid rises from a microchip and connects through turquoise lines to circuit boards, a smartphone, a weather sensor, a security camera, and a small wheeled robot." height="1024" src="poster.jpg" width="1536" fetchpriority="high" /></a>
+</figure>
 <p class="essay-paragraph">The architecture of modern computing has evolved through successive software abstractions designed primarily to make human programming more productive. Artificial intelligence changes that economic equation. Coding agents can operate through command-line interfaces, manipulate assembly code and binaries, compile, test, debug and optimize implementations. A sophisticated engineering process can therefore produce a small, highly specialized deployed system instead of carrying an entire development environment into the final application.</p>
 <p class="essay-paragraph">Two experimental projects illustrate this direction. ASM Chat runs Qwen3-0.6B locally on a Samsung Galaxy S26 using an approximately 95 KB ARM64 assembly inference engine within Android, with a browser alternative based on llama.cpp and WebAssembly. Preliminary reported speeds are approximately 70 and 34.6 tokens per second respectively. Intent to Silicon approaches the problem from the opposite direction, generating purpose-built boot code, a protected kernel and applications. Its v0.7 prototype runs small Qwen models in a roughly 50 KB system image under QEMU emulation, excluding model weights. Physical-board performance remains unverified. The emergence of Blood, a pre-alpha language compiling to native machine code and WebAssembly with built-in verification, adds another promising direction.</p>
 <p class="essay-paragraph">Together these developments suggest a pathway from the Internet of Things (IoT), in which interconnected devices sense and communicate, toward the Artificial Intelligence of Things (AIoT), in which devices can interpret information and make context-dependent decisions. Computational minimalism is especially important for inexpensive embedded boards constrained by memory, energy, storage and processing capability. Local, specialized models and purpose-built systems can distribute useful intelligence across the physical environment.</p>
