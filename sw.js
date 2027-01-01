@@ -1,7 +1,7 @@
 /* Service worker for Javed Alam's bio site (GitHub Pages subpath /bio/).
    HTML: network-first (fresh content online, cached copy offline).
    Same-origin static assets: stale-while-revalidate. */
-const APP_VERSION = '1.0.16';
+const APP_VERSION = '1.0.17';
 const CACHE_NAME = 'javed-alam-bio-v' + APP_VERSION;
 
 const PRECACHE = [
@@ -25,6 +25,7 @@ const PRECACHE = [
   './icons/icon-512-maskable.png',
   './icons/apple-touch-icon.png',
   // article poster thumbnails shown on the bio pages (lazy-loaded, so cached ahead for offline)
+  './articles/one-binary-four-machines/poster-thumb.jpg',
   './articles/blood-browser-android-agent/poster-thumb.jpg',
   './articles/beyond-the-computing-pyramid/poster-thumb.jpg',
   './articles/engineering-education-ai-agents/poster-thumb.jpg',
